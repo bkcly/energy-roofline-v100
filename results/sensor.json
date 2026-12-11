@@ -1,0 +1,155 @@
+{
+  "power_inst_w": {
+    "lag_s": 0.016,
+    "shortest_resolved_period_s": 0.1,
+    "short_phase_check": {
+      "plateau_w": 239.505,
+      "threshold_ms": 250,
+      "median_err_at_threshold": 0.0035165195772935975,
+      "window_at_threshold_ms": 250.10397844016552,
+      "threshold_ok": true,
+      "shortest_window_within_5pct_ms": 250.10397844016552,
+      "table": [
+        {
+          "period_s": 0.01,
+          "on_window_ms": 5.1577,
+          "n_windows": 1045,
+          "median_err": -0.6848,
+          "p90_abs_err": 0.7203
+        },
+        {
+          "period_s": 0.02,
+          "on_window_ms": 10.152,
+          "n_windows": 574,
+          "median_err": -0.6054,
+          "p90_abs_err": 0.6875
+        },
+        {
+          "period_s": 0.05,
+          "on_window_ms": 25.092,
+          "n_windows": 234,
+          "median_err": -0.3639,
+          "p90_abs_err": 0.3932
+        },
+        {
+          "period_s": 0.1,
+          "on_window_ms": 50.0838,
+          "n_windows": 120,
+          "median_err": -0.2303,
+          "p90_abs_err": 0.2438
+        },
+        {
+          "period_s": 0.2,
+          "on_window_ms": 100.0775,
+          "n_windows": 60,
+          "median_err": -0.0974,
+          "p90_abs_err": 0.1091
+        },
+        {
+          "period_s": 0.5,
+          "on_window_ms": 250.104,
+          "n_windows": 24,
+          "median_err": 0.0035,
+          "p90_abs_err": 0.0249
+        },
+        {
+          "period_s": 1.0,
+          "on_window_ms": 500.122,
+          "n_windows": 12,
+          "median_err": -0.028,
+          "p90_abs_err": 0.0499
+        },
+        {
+          "period_s": 2.0,
+          "on_window_ms": 1000.0739,
+          "n_windows": 6,
+          "median_err": -0.0209,
+          "p90_abs_err": 0.0281
+        }
+      ]
+    }
+  },
+  "power_w": {
+    "lag_s": 0.0165,
+    "shortest_resolved_period_s": 0.1,
+    "short_phase_check": {
+      "plateau_w": 239.505,
+      "threshold_ms": 250,
+      "median_err_at_threshold": 0.0027467523248773107,
+      "window_at_threshold_ms": 250.10397844016552,
+      "threshold_ok": true,
+      "shortest_window_within_5pct_ms": 250.10397844016552,
+      "table": [
+        {
+          "period_s": 0.01,
+          "on_window_ms": 5.1577,
+          "n_windows": 1045,
+          "median_err": -0.6848,
+          "p90_abs_err": 0.7202
+        },
+        {
+          "period_s": 0.02,
+          "on_window_ms": 10.152,
+          "n_windows": 574,
+          "median_err": -0.6053,
+          "p90_abs_err": 0.6882
+        },
+        {
+          "period_s": 0.05,
+          "on_window_ms": 25.092,
+          "n_windows": 234,
+          "median_err": -0.3648,
+          "p90_abs_err": 0.3941
+        },
+        {
+          "period_s": 0.1,
+          "on_window_ms": 50.0838,
+          "n_windows": 120,
+          "median_err": -0.2309,
+          "p90_abs_err": 0.242
+        },
+        {
+          "period_s": 0.2,
+          "on_window_ms": 100.0775,
+          "n_windows": 60,
+          "median_err": -0.097,
+          "p90_abs_err": 0.1109
+        },
+        {
+          "period_s": 0.5,
+          "on_window_ms": 250.104,
+          "n_windows": 24,
+          "median_err": 0.0027,
+          "p90_abs_err": 0.0253
+        },
+        {
+          "period_s": 1.0,
+          "on_window_ms": 500.122,
+          "n_windows": 12,
+          "median_err": -0.028,
+          "p90_abs_err": 0.0508
+        },
+        {
+          "period_s": 2.0,
+          "on_window_ms": 1000.0739,
+          "n_windows": 6,
+          "median_err": -0.0207,
+          "p90_abs_err": 0.0247
+        }
+      ]
+    }
+  },
+  "gpu": {
+    "gpu_name": "Tesla V100-PCIE-32GB",
+    "gpu_uuid": "card-C",
+    "pci_bus_id": "00000000:62:00.0",
+    "driver_version": "560.35.03",
+    "nvml_version": "12.560.35.03",
+    "power_limit_w": 250.0,
+    "nvml_visible_gpus": 4,
+    "inst_field_supported": true,
+    "energy_counter_supported": true,
+    "throttle_reasons_fn": "nvmlDeviceGetCurrentClocksEventReasons",
+    "nvidia_ml_py_version": "13.595.45"
+  }
+}

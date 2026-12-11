@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-11-30T09:54:27Z",
+  "content": {
+    "roofline_lock_sha256": "7c1a44c6595021b9be821c100fd5451bdcdafc01a07ac38933f8cdd7a79c7f5a",
+    "tag": "pixart",
+    "n_rows": 9,
+    "models": [
+      "d26_",
+      "d27_",
+      "d27s_",
+      "nnls_",
+      "primary",
+      "sec_"
+    ],
+    "raw_files_sha256": {}
+  },
+  "file_sha256": {
+    "predictions_pixart.csv": "44e88ca3694718da00311ab2b091a684e8f30def0565ee532afcc88501c5d665",
+    "counts.csv": "82ae638d9979b626c714915190f42c76c26e7cc404f2eeffceef25ac01829a03"
+  },
+  "lock_sha256": "f41fb684b16df5bd37edb490ae1ea10135b07e48fdd5f44962db41c7f3f5752d"
+}

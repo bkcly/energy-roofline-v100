@@ -1,0 +1,52 @@
+# Sweep settings. Changing anything here after the lock must be written in DECISIONS.md.
+seed: 20261112
+interval_ms: 10          # monitor period; the V100 sensor updates about every 20 ms
+repeats: 5               # marked repeats per setting
+nomark_repeats: 1        # one extra run per setting with phase marks off (overhead check)
+gap_s: 10                # idle between runs
+idle_start_s: 60
+warmup_s: 120
+idle_end_s: 60
+loop_s: 10               # phase loops (prefill, text encoder, VAE decode)
+llm_max_input_tokens: 256
+
+qwen:
+  batch: [1, 4, 16, 64]
+  out_len: [128, 512]
+sd15:
+  batch: [1, 4, 16]
+  steps: [20, 50]
+  res: [512, 768]
+pixart:                  # held-out model: measured only after the predictions are locked
+  batch: [1, 4, 16]
+  steps: [20, 50]
+  res: [512]
+
+calibration:
+  repeats: 3             # every block three times, each round in its own random order (D27; was 2)
+  gap_s: 3
+  drift_idle_s: 60       # idle before the drift block (D27)
+  drift_seconds: 90      # one long block below the cap: power against temperature
+  square_periods_s: [0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1.0, 2.0]
+  square_periods_quick: [0.05, 0.2]
+  square_seconds: 12
+
+quick:                   # smoke tests and Mac tests: minutes, not hours
+  repeats: 1
+  nomark_repeats: 1
+  gap_s: 1
+  idle_start_s: 2
+  warmup_s: 2
+  idle_end_s: 2
+  loop_s: 1
+  qwen:
+    batch: [1, 2]
+    out_len: [8]
+  sd15:
+    batch: [1]
+    steps: [4]
+    res: [512]
+  pixart:
+    batch: [1]
+    steps: [4]
+    res: [512]

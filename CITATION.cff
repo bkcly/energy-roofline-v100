@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the report below."
+title: "Energy roofline for AI inference phases on an NVIDIA V100: code and data"
+authors:
+  - family-names: Coulibaly
+    given-names: Bakary
+    affiliation: Khalifa University
+repository-code: "https://github.com/bkcly/energy-roofline-v100"
+license: MIT
+date-released: 2026-12-13
+preferred-citation:
+  type: report
+  title: "Can an Energy Roofline Predict the Energy of Each Phase of AI Inference? A Blind Test on an NVIDIA V100 GPU"
+  authors:
+    - family-names: Coulibaly
+      given-names: Bakary
+      affiliation: Khalifa University
+  institution:
+    name: Khalifa University
+  year: 2026
+  notes: "COSC 738 course project report, Fall 2026"

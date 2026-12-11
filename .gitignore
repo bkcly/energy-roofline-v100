@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+data/
+runs/
+*.parquet
+.DS_Store
+REVISION.txt
+_data/
+notebook/out/
+paper/

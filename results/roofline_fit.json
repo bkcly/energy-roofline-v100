@@ -1,0 +1,77 @@
+{
+  "P_static": 70.4839757513903,
+  "e_tc": 9.587972947643337e-12,
+  "e_simt": 1.1625771932460299e-11,
+  "e_byte": 7.538309425613852e-11,
+  "e_fma": 6.044113340066769e-12,
+  "form": "primary",
+  "fma_split": true,
+  "F_ceil": 91547027772431.11,
+  "F_simt_ceil": 14018580972095.535,
+  "F_simt_ceil_source": "fastest FP32 GEMM",
+  "B_ceil": 896083453916.3639,
+  "t_op": 7.814560507167884e-06,
+  "k_flop": 2.740295946890215e-12,
+  "k_flop_source": "anchor_gemm",
+  "p_idle": 33.36841954499763,
+  "power_limit": 246.33936473341777,
+  "power_limit_official": 250.0,
+  "cap": {
+    "P_cap": 246.33936473341777,
+    "rule": "median of capped FP16 GEMM blocks",
+    "n_capped": 33,
+    "flagged": [
+      "gemm_K128",
+      "gemm_K4096"
+    ],
+    "capped_range_w": [
+      242.71162712957087,
+      248.60837454027106
+    ]
+  },
+  "n": 110,
+  "r2": 0.9325326794850052,
+  "rmse_w": 12.480304009647924,
+  "max_abs_resid_w": 45.96094029710949,
+  "max_rel_resid": 0.3698369297706134,
+  "below_cap": {
+    "n": 72,
+    "r2": 0.8778535242930753,
+    "rmse_w": 15.02813140394889,
+    "max_abs_resid_w": 45.96094029710949,
+    "max_rel_resid": 0.3698369297706134
+  },
+  "n_blocks": 110,
+  "n_blocks_at_cap": 40,
+  "fit_form": "P = min(P_static + e_tc F_tc + e_simt F_simt + e_byte B + e_fma F_fma, P_cap), coefficients >= 0; F_fma = FLOP/s of the fma and stream kernels, fit only (D28)",
+  "uncapped_nnls": {
+    "P_static": 99.8654224614845,
+    "e_tc": 1.966069609561547e-12,
+    "e_simt": 9.43093259485148e-12,
+    "e_byte": 8.006158967159638e-11,
+    "e_fma": 3.210852040180755e-12,
+    "n": 110,
+    "r2": 0.5751191129253106,
+    "rmse_w": 31.319298852470993,
+    "max_abs_resid_w": 70.83221505677976,
+    "max_rel_resid": 0.7030681736274136
+  },
+  "units": {
+    "P_static": "W",
+    "e_tc": "J/FLOP",
+    "e_simt": "J/FLOP",
+    "e_byte": "J/byte",
+    "e_fma": "J/FLOP",
+    "F_ceil": "FLOP/s",
+    "F_simt_ceil": "FLOP/s",
+    "B_ceil": "byte/s",
+    "t_op": "s",
+    "k_flop": "J/FLOP"
+  },
+  "power_col": "power_inst_w",
+  "lag_s": 0.016,
+  "gpu_uuid": "card-C",
+  "calibration_session": "calib_10825846",
+  "anchor_gemm_w": 248.29481561836963,
+  "anchor_stream_w": 127.17450505928815
+}
