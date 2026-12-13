@@ -1,0 +1,152 @@
+{
+  "pixart_11449947_b0": {
+    "runs_set_aside": [
+      "batch1_steps20_res512_r2",
+      "batch1_steps20_res512_r1",
+      "batch1_steps20_res512_r4"
+    ],
+    "gaps_ok": false,
+    "gaps": {
+      "n": 51858,
+      "median_ms": 10.000012814998627,
+      "p99_ms": 11.579291373491282,
+      "max_ms": 210.45059338212013,
+      "frac_over_2x": 0.001061079600262376,
+      "excluded_windows": 1,
+      "max_ms_all": 210.45059338212013
+    },
+    "max_gap_ms_scored_runs": 210.45059338212013,
+    "counter_max_dev": 0.00208404008257701,
+    "counter_ok": true,
+    "marks_overhead": [
+      {
+        "batch": "1",
+        "steps": 20.0,
+        "res": "512",
+        "time_dev": -0.03543998956186789,
+        "energy_dev": -0.024073240790772443,
+        "energy_source": "counter_energy_j"
+      },
+      {
+        "batch": "1",
+        "steps": 50.0,
+        "res": "512",
+        "time_dev": -0.015851736214414047,
+        "energy_dev": -0.018670620835761098,
+        "energy_source": "counter_energy_j"
+      }
+    ],
+    "marks_ok": false,
+    "anchor_gemm_w": 248.8748417071311,
+    "anchor_stream_w": 133.83162333584355,
+    "gpu_uuid": "card-F",
+    "sampling_interval_ms": 10,
+    "idle_w": 35.326,
+    "hot_idle_w": 45.434
+  },
+  "pixart_11449947_b1": {
+    "runs_set_aside": [
+      "batch4_steps20_res512_r2",
+      "batch4_steps50_res512_r4",
+      "batch4_steps50_res512_r1",
+      "batch4_steps20_res512_r1",
+      "batch4_steps20_res512_r0",
+      "batch4_steps20_res512_r4",
+      "batch4_steps50_res512_r3",
+      "batch4_steps50_res512_r0",
+      "batch4_steps50_res512_r2",
+      "batch4_steps20_res512_r3",
+      "loop_text_encoder_batch4_res512",
+      "loop_vae_decode_batch4_res512"
+    ],
+    "gaps_ok": false,
+    "gaps": {
+      "n": 44947,
+      "median_ms": 10.001087561249733,
+      "p99_ms": 60.20194701850414,
+      "max_ms": 165.5592266470194,
+      "frac_over_2x": 0.10095929132631486,
+      "excluded_windows": 1,
+      "max_ms_all": 165.5592266470194
+    },
+    "max_gap_ms_scored_runs": 102.02846862375736,
+    "counter_max_dev": 0.003545723014666713,
+    "counter_ok": true,
+    "marks_overhead": [
+      {
+        "batch": "4",
+        "steps": 20.0,
+        "res": "512",
+        "time_dev": -0.0013874042974878487,
+        "energy_dev": 7.064016157021236e-05,
+        "energy_source": "counter_energy_j"
+      },
+      {
+        "batch": "4",
+        "steps": 50.0,
+        "res": "512",
+        "time_dev": -0.014512130085671426,
+        "energy_dev": -0.006136354589962756,
+        "energy_source": "counter_energy_j"
+      }
+    ],
+    "marks_ok": true,
+    "anchor_gemm_w": 246.85788465550652,
+    "anchor_stream_w": 132.1825759949939,
+    "gpu_uuid": "card-G",
+    "sampling_interval_ms": 10,
+    "idle_w": 36.51,
+    "hot_idle_w": 44.03
+  },
+  "pixart_11449947_b2": {
+    "runs_set_aside": [
+      "batch16_steps20_res512_r2",
+      "batch16_steps50_res512_r4",
+      "batch16_steps50_res512_r1",
+      "batch16_steps20_res512_r1",
+      "batch16_steps20_res512_r0",
+      "batch16_steps20_res512_r4",
+      "batch16_steps50_res512_r3",
+      "batch16_steps50_res512_r0",
+      "batch16_steps50_res512_r2"
+    ],
+    "gaps_ok": false,
+    "gaps": {
+      "n": 73827,
+      "median_ms": 10.000456124544144,
+      "p99_ms": 49.05234081670624,
+      "max_ms": 224.79247115552425,
+      "frac_over_2x": 0.061444868980841665,
+      "excluded_windows": 1,
+      "max_ms_all": 224.79247115552425
+    },
+    "max_gap_ms_scored_runs": 224.79247115552425,
+    "counter_max_dev": 0.003096558467624133,
+    "counter_ok": true,
+    "marks_overhead": [
+      {
+        "batch": "16",
+        "steps": 20.0,
+        "res": "512",
+        "time_dev": -0.0016587015535477478,
+        "energy_dev": -0.003908913083909282,
+        "energy_source": "counter_energy_j"
+      },
+      {
+        "batch": "16",
+        "steps": 50.0,
+        "res": "512",
+        "time_dev": -0.0018530016811533212,
+        "energy_dev": -0.0011282585609942997,
+        "energy_source": "counter_energy_j"
+      }
+    ],
+    "marks_ok": true,
+    "anchor_gemm_w": 247.14926209655223,
+    "anchor_stream_w": 129.77169039704975,
+    "gpu_uuid": "card-H",
+    "sampling_interval_ms": 10,
+    "idle_w": 34.906,
+    "hot_idle_w": 39.903
+  }
+}

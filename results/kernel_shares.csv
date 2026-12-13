@@ -1,0 +1,107 @@
+model,setting,batch,phase,class,kernel_s,share
+qwen,batch16_out_len128,16,decode,attention,0.21689483499999998,0.12479619236357667
+qwen,batch16_out_len128,16,decode,copy and concatenate,0.35857122599999885,0.20631345922063743
+qwen,batch16_out_len128,16,decode,matrix multiply,0.8557160510000015,0.4923589116780784
+qwen,batch16_out_len128,16,decode,normalization,0.08054965900000026,0.04634638136673259
+qwen,batch16_out_len128,16,decode,other elementwise,0.22626063799999888,0.13018505537097483
+qwen,batch16_out_len128,16,prefill,attention,0.0031106949999999997,0.032072600515935946
+qwen,batch16_out_len128,16,prefill,copy and concatenate,0.006412015,0.06611062659540361
+qwen,batch16_out_len128,16,prefill,matrix multiply,0.06973917699999999,0.7190408459302979
+qwen,batch16_out_len128,16,prefill,normalization,0.0032187889999999992,0.03318709604833934
+qwen,batch16_out_len128,16,prefill,other elementwise,0.014508496999999999,0.14958883091002337
+qwen,batch1_out_len128,1,decode,copy and concatenate,0.16084704400000044,0.13664953293006718
+qwen,batch1_out_len128,1,decode,matrix multiply,0.7418101920000003,0.6302137343572395
+qwen,batch1_out_len128,1,decode,normalization,0.054922506000000905,0.04666007285933657
+qwen,batch1_out_len128,1,decode,other elementwise,0.2194974169999985,0.1864766598533567
+qwen,batch1_out_len128,1,prefill,copy and concatenate,0.0014052539999999999,0.09545828405043853
+qwen,batch1_out_len128,1,prefill,matrix multiply,0.010071584999999997,0.6841583242375654
+qwen,batch1_out_len128,1,prefill,normalization,0.000589619,0.04005255845814032
+qwen,batch1_out_len128,1,prefill,other elementwise,0.0026546739999999997,0.18033083325385577
+qwen,batch4_out_len128,4,decode,attention,0.128809007,0.0858131181734954
+qwen,batch4_out_len128,4,decode,copy and concatenate,0.18438188499999877,0.12283601011345996
+qwen,batch4_out_len128,4,decode,matrix multiply,0.8971680290000081,0.5976972254281849
+qwen,batch4_out_len128,4,decode,normalization,0.06521784999999936,0.043448414046629844
+qwen,batch4_out_len128,4,decode,other elementwise,0.22546420900000122,0.15020523223822982
+qwen,batch4_out_len128,4,prefill,attention,0.001155942,0.03474018403063277
+qwen,batch4_out_len128,4,prefill,copy and concatenate,0.0021839769999999997,0.06563630605918744
+qwen,batch4_out_len128,4,prefill,matrix multiply,0.02450998,0.7366124042444417
+qwen,batch4_out_len128,4,prefill,normalization,0.0008444360000000001,0.0253783165955484
+qwen,batch4_out_len128,4,prefill,other elementwise,0.004579582,0.13763278907018972
+qwen,batch64_out_len128,64,decode,attention,0.690613103,0.20211364514065777
+qwen,batch64_out_len128,64,decode,copy and concatenate,1.1118518929999994,0.32539266627666413
+qwen,batch64_out_len128,64,decode,matrix multiply,1.289584085000001,0.3774074644725211
+qwen,batch64_out_len128,64,decode,normalization,0.0788153810000005,0.02306597410020447
+qwen,batch64_out_len128,64,decode,other elementwise,0.2460899080000002,0.07202025000995262
+qwen,batch64_out_len128,64,prefill,attention,0.01647644,0.03933282754424884
+qwen,batch64_out_len128,64,prefill,copy and concatenate,0.027523107999999998,0.06570361440006067
+qwen,batch64_out_len128,64,prefill,matrix multiply,0.29759433100000005,0.7104220632229481
+qwen,batch64_out_len128,64,prefill,normalization,0.012842457000000002,0.030657723781680475
+qwen,batch64_out_len128,64,prefill,other elementwise,0.064461593,0.1538837710510619
+sd15,batch16_steps4_res512,16,denoise,attention,1.106402545,0.348990441187367
+sd15,batch16_steps4_res512,16,denoise,convolution,0.9296940789999999,0.29325162732655574
+sd15,batch16_steps4_res512,16,denoise,copy and concatenate,0.08969675599999999,0.02829287639564821
+sd15,batch16_steps4_res512,16,denoise,matrix multiply,0.5243650169999999,0.16539945560776995
+sd15,batch16_steps4_res512,16,denoise,normalization,0.15531225799999998,0.04898984884495739
+sd15,batch16_steps4_res512,16,denoise,other elementwise,0.364824042,0.1150757506377017
+sd15,batch16_steps4_res512,16,text_encoder,attention,0.0010424260000000002,0.08563304853771088
+sd15,batch16_steps4_res512,16,text_encoder,copy and concatenate,6.6335e-05,0.005449277238623222
+sd15,batch16_steps4_res512,16,text_encoder,matrix multiply,0.008364624999999999,0.6871359104864515
+sd15,batch16_steps4_res512,16,text_encoder,normalization,0.0005386210000000002,0.044246553939013784
+sd15,batch16_steps4_res512,16,text_encoder,other elementwise,0.002161167,0.17753520979820053
+sd15,batch16_steps4_res512,16,vae_decode,attention,0.025575671999999997,0.02480239332355618
+sd15,batch16_steps4_res512,16,vae_decode,convolution,0.5947800239999999,0.576796891054991
+sd15,batch16_steps4_res512,16,vae_decode,copy and concatenate,0.0032906190000000007,0.00319112736181349
+sd15,batch16_steps4_res512,16,vae_decode,matrix multiply,0.0026333119999999996,0.0025536939935592064
+sd15,batch16_steps4_res512,16,vae_decode,normalization,0.25512256199999994,0.24740894895889137
+sd15,batch16_steps4_res512,16,vae_decode,other elementwise,0.14977539399999998,0.14524694530718868
+sd15,batch1_steps4_res512,1,denoise,attention,0.07781915600000001,0.28613064672150934
+sd15,batch1_steps4_res512,1,denoise,convolution,0.09670691,0.3555783964135873
+sd15,batch1_steps4_res512,1,denoise,copy and concatenate,0.006285336,0.02311034129619684
+sd15,batch1_steps4_res512,1,denoise,matrix multiply,0.049299552999999996,0.1812678742361498
+sd15,batch1_steps4_res512,1,denoise,normalization,0.016030284,0.0589412140122602
+sd15,batch1_steps4_res512,1,denoise,other elementwise,0.025829473999999998,0.09497152732029641
+sd15,batch1_steps4_res512,1,text_encoder,attention,0.000419803,0.1218062360401128
+sd15,batch1_steps4_res512,1,text_encoder,copy and concatenate,4.0544e-05,0.011763879805552444
+sd15,batch1_steps4_res512,1,text_encoder,matrix multiply,0.0024243529999999998,0.7034283074741141
+sd15,batch1_steps4_res512,1,text_encoder,normalization,0.00025109900000000007,0.07285661146641709
+sd15,batch1_steps4_res512,1,text_encoder,other elementwise,0.00031068299999999997,0.09014496521380352
+sd15,batch1_steps4_res512,1,vae_decode,attention,0.00151371,0.02354940358266252
+sd15,batch1_steps4_res512,1,vae_decode,convolution,0.037123928,0.5775520826616098
+sd15,batch1_steps4_res512,1,vae_decode,copy and concatenate,0.00019971099999999999,0.0031069854456250634
+sd15,batch1_steps4_res512,1,vae_decode,matrix multiply,0.000163902,0.0025498902339322277
+sd15,batch1_steps4_res512,1,vae_decode,normalization,0.015927903,0.24779688049395268
+sd15,batch1_steps4_res512,1,vae_decode,other elementwise,0.009348907,0.14544475758221767
+sd15,batch1_steps4_res768,1,denoise,attention,0.34348776400000003,0.453601833560108
+sd15,batch1_steps4_res768,1,denoise,convolution,0.218126726,0.288053005760238
+sd15,batch1_steps4_res768,1,denoise,copy and concatenate,0.013387865999999998,0.017679699836577085
+sd15,batch1_steps4_res768,1,denoise,matrix multiply,0.093861273,0.12395098165152064
+sd15,batch1_steps4_res768,1,denoise,normalization,0.033316448000000005,0.04399691483772911
+sd15,batch1_steps4_res768,1,denoise,other elementwise,0.05506501899999999,0.07271756435382712
+sd15,batch1_steps4_res768,1,text_encoder,attention,0.00042479599999999996,0.12403074519879997
+sd15,batch1_steps4_res768,1,text_encoder,copy and concatenate,3.9838999999999996e-05,0.01163207953458835
+sd15,batch1_steps4_res768,1,text_encoder,matrix multiply,0.0024073339999999997,0.7028866325539975
+sd15,batch1_steps4_res768,1,text_encoder,normalization,0.00024940699999999994,0.07282115666766424
+sd15,batch1_steps4_res768,1,text_encoder,other elementwise,0.00030354899999999996,0.08862938604494988
+sd15,batch1_steps4_res768,1,vae_decode,attention,0.007935985,0.05321131175122881
+sd15,batch1_steps4_res768,1,vae_decode,convolution,0.083631061,0.560751873769549
+sd15,batch1_steps4_res768,1,vae_decode,copy and concatenate,0.00047109899999999994,0.0031587503951547467
+sd15,batch1_steps4_res768,1,vae_decode,matrix multiply,0.000313405,0.0021014015474315876
+sd15,batch1_steps4_res768,1,vae_decode,normalization,0.035757052,0.239753432154534
+sd15,batch1_steps4_res768,1,vae_decode,other elementwise,0.021032336999999998,0.14102323038210185
+sd15,batch4_steps4_res512,4,denoise,attention,0.275276635,0.33046574087684916
+sd15,batch4_steps4_res512,4,denoise,convolution,0.259413407,0.31142215806889173
+sd15,batch4_steps4_res512,4,denoise,copy and concatenate,0.022727667,0.02728424558647092
+sd15,batch4_steps4_res512,4,denoise,matrix multiply,0.138734445,0.16654875613421927
+sd15,batch4_steps4_res512,4,denoise,normalization,0.042317181999999995,0.05080118369454227
+sd15,batch4_steps4_res512,4,denoise,other elementwise,0.094526648,0.11347791563902666
+sd15,batch4_steps4_res512,4,text_encoder,attention,0.000498908,0.09653512378704177
+sd15,batch4_steps4_res512,4,text_encoder,copy and concatenate,5.1071e-05,0.009881872623666106
+sd15,batch4_steps4_res512,4,text_encoder,matrix multiply,0.0037910360000000002,0.7335383067441927
+sd15,batch4_steps4_res512,4,text_encoder,normalization,0.00028147099999999993,0.05446262202141964
+sd15,batch4_steps4_res512,4,text_encoder,other elementwise,0.000545664,0.10558207482367964
+sd15,batch4_steps4_res512,4,vae_decode,attention,0.006284255,0.02437330028193497
+sd15,batch4_steps4_res512,4,vae_decode,convolution,0.148836031,0.5772562183320668
+sd15,batch4_steps4_res512,4,vae_decode,copy and concatenate,0.0008261059999999998,0.0032040280992270626
+sd15,batch4_steps4_res512,4,vae_decode,matrix multiply,0.000654043,0.0025366867570296866
+sd15,batch4_steps4_res512,4,vae_decode,normalization,0.063798643,0.24744118171827342
+sd15,batch4_steps4_res512,4,vae_decode,other elementwise,0.037434491,0.14518858481146804

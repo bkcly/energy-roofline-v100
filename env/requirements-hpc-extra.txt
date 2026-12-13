@@ -1,0 +1,13 @@
+# Added on top of a clone of ER_BASE_ENV, which already pins torch==2.6.0+cu124,
+# transformers==5.4.0, nvidia-ml-py, pandas, pyarrow and scipy.
+diffusers==0.43.0
+accelerate==1.15.0
+sentencepiece==0.2.3
+# PixArt-alpha ships its T5 tokenizer as spiece.model only; transformers 5.4.0 converts it
+# with SentencePieceExtractor, which needs protobuf (probe 10824176 failed without it).
+protobuf==7.36.2
+pyyaml==6.0.3
+pytest==9.2.0
+# Without this pin, pip pulls huggingface-hub 2.x for diffusers, and transformers 5.4.0
+# refuses to import (it needs >=1.5,<2.0). 1.33.0 is what the tested Mac env resolved.
+huggingface-hub==1.33.0

@@ -1,0 +1,841 @@
+session,model,batch,steps,res,run_id,image,caption,clip_score,clip_control,own_caption_best
+sd15_10824547_b0,sd15,1,20,512,b1_s20_r512,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,32.129852,15.832295,True
+sd15_10824547_b0,sd15,1,20,768,b1_s20_r768,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.123322,15.578308,True
+sd15_10824547_b0,sd15,1,50,512,b1_s50_r512,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.548325,13.583289,True
+sd15_10824547_b0,sd15,1,50,768,b1_s50_r768,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,28.914888,14.739032,True
+sd15_10824547_b1,sd15,4,20,512,b4_s20_r512,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,32.20968,15.986273,True
+sd15_10824547_b1,sd15,4,20,512,b4_s20_r512,001.png,A orange and white cat sleeping on top of a blanket on a bed.,33.28557,13.444717,True
+sd15_10824547_b1,sd15,4,20,512,b4_s20_r512,002.png,A couple of people sitting on top of a wooden bench.,30.023592,15.222585,True
+sd15_10824547_b1,sd15,4,20,512,b4_s20_r512,003.png,A person is jumping with a Frisbee in the air.,28.323242,17.463734,True
+sd15_10824547_b1,sd15,4,20,768,b4_s20_r768,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.106384,15.613479,True
+sd15_10824547_b1,sd15,4,20,768,b4_s20_r768,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.08319,14.563281,True
+sd15_10824547_b1,sd15,4,20,768,b4_s20_r768,002.png,A couple of people sitting on top of a wooden bench.,32.63726,16.293722,True
+sd15_10824547_b1,sd15,4,20,768,b4_s20_r768,003.png,A person is jumping with a Frisbee in the air.,32.565147,17.388592,True
+sd15_10824547_b1,sd15,4,50,512,b4_s50_r512,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.571627,13.62112,True
+sd15_10824547_b1,sd15,4,50,512,b4_s50_r512,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.41732,14.433588,True
+sd15_10824547_b1,sd15,4,50,512,b4_s50_r512,002.png,A couple of people sitting on top of a wooden bench.,30.899,15.481764,True
+sd15_10824547_b1,sd15,4,50,512,b4_s50_r512,003.png,A person is jumping with a Frisbee in the air.,28.692793,17.143703,True
+sd15_10824547_b1,sd15,4,50,768,b4_s50_r768,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,28.926723,14.791067,True
+sd15_10824547_b1,sd15,4,50,768,b4_s50_r768,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.686962,14.334372,True
+sd15_10824547_b1,sd15,4,50,768,b4_s50_r768,002.png,A couple of people sitting on top of a wooden bench.,33.100014,17.043333,True
+sd15_10824547_b1,sd15,4,50,768,b4_s50_r768,003.png,A person is jumping with a Frisbee in the air.,35.195877,17.897835,True
+sd15_10824547_b2,sd15,16,20,512,b16_s20_r512,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,32.24799,15.782178,True
+sd15_10824547_b2,sd15,16,20,512,b16_s20_r512,001.png,A orange and white cat sleeping on top of a blanket on a bed.,33.0938,13.383387,True
+sd15_10824547_b2,sd15,16,20,512,b16_s20_r512,002.png,A couple of people sitting on top of a wooden bench.,30.052004,15.242397,True
+sd15_10824547_b2,sd15,16,20,512,b16_s20_r512,003.png,A person is jumping with a Frisbee in the air.,27.667124,17.324194,False
+sd15_10824547_b2,sd15,16,20,512,b16_s20_r512,004.png,a blinder that has some vegetables in it,25.037457,13.712733,True
+sd15_10824547_b2,sd15,16,20,512,b16_s20_r512,005.png,a street light is on at the top of a hilll,28.447243,17.993855,True
+sd15_10824547_b2,sd15,16,20,512,b16_s20_r512,006.png,A group of people who are standing in the grass.,29.275827,13.887963,True
+sd15_10824547_b2,sd15,16,20,512,b16_s20_r512,007.png,Train stopped at the platform has it's doors opened on one side,26.558537,15.262087,True
+sd15_10824547_b2,sd15,16,20,512,b16_s20_r512,008.png,A group of guys are sitting at a table eating and laughing.,31.417551,14.182724,True
+sd15_10824547_b2,sd15,16,20,512,b16_s20_r512,009.png,Man holding a bag and a half in the shape of an umbrella.,25.762114,16.021753,True
+sd15_10824547_b2,sd15,16,20,512,b16_s20_r512,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.182264,12.509024,True
+sd15_10824547_b2,sd15,16,20,512,b16_s20_r512,011.png,A tourist unfolds an umbrella near ancient ruins.,35.12398,15.961477,True
+sd15_10824547_b2,sd15,16,20,512,b16_s20_r512,012.png,A city bus 18 parked in a red zone.,31.235182,15.938874,True
+sd15_10824547_b2,sd15,16,20,512,b16_s20_r512,013.png,there is a young boy that is riding a horse,27.010347,16.487526,True
+sd15_10824547_b2,sd15,16,20,512,b16_s20_r512,014.png,Two people holding surfboards walk down a beach.,28.036016,18.07033,True
+sd15_10824547_b2,sd15,16,20,512,b16_s20_r512,015.png,A plane is surrounded by a high barbed-wire fence.,28.750443,14.583202,True
+sd15_10824547_b2,sd15,16,20,768,b16_s20_r768,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.077559,15.577355,True
+sd15_10824547_b2,sd15,16,20,768,b16_s20_r768,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.02598,14.668216,True
+sd15_10824547_b2,sd15,16,20,768,b16_s20_r768,002.png,A couple of people sitting on top of a wooden bench.,32.691887,16.312744,True
+sd15_10824547_b2,sd15,16,20,768,b16_s20_r768,003.png,A person is jumping with a Frisbee in the air.,32.444725,17.330755,True
+sd15_10824547_b2,sd15,16,20,768,b16_s20_r768,004.png,a blinder that has some vegetables in it,25.67547,13.583207,True
+sd15_10824547_b2,sd15,16,20,768,b16_s20_r768,005.png,a street light is on at the top of a hilll,26.822592,16.510206,True
+sd15_10824547_b2,sd15,16,20,768,b16_s20_r768,006.png,A group of people who are standing in the grass.,31.234726,15.6075,True
+sd15_10824547_b2,sd15,16,20,768,b16_s20_r768,007.png,Train stopped at the platform has it's doors opened on one side,29.173563,15.805909,True
+sd15_10824547_b2,sd15,16,20,768,b16_s20_r768,008.png,A group of guys are sitting at a table eating and laughing.,31.264566,14.1735525,True
+sd15_10824547_b2,sd15,16,20,768,b16_s20_r768,009.png,Man holding a bag and a half in the shape of an umbrella.,32.126312,15.758184,True
+sd15_10824547_b2,sd15,16,20,768,b16_s20_r768,010.png,Two burgers sit on a plate next to carrots and potatoes.,30.233562,13.086168,True
+sd15_10824547_b2,sd15,16,20,768,b16_s20_r768,011.png,A tourist unfolds an umbrella near ancient ruins.,37.980488,15.540797,True
+sd15_10824547_b2,sd15,16,20,768,b16_s20_r768,012.png,A city bus 18 parked in a red zone.,28.453527,15.593242,True
+sd15_10824547_b2,sd15,16,20,768,b16_s20_r768,013.png,there is a young boy that is riding a horse,30.379105,17.367651,True
+sd15_10824547_b2,sd15,16,20,768,b16_s20_r768,014.png,Two people holding surfboards walk down a beach.,26.413597,16.357836,True
+sd15_10824547_b2,sd15,16,20,768,b16_s20_r768,015.png,A plane is surrounded by a high barbed-wire fence.,32.547504,16.436468,True
+sd15_10824547_b2,sd15,16,50,512,b16_s50_r512,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.522064,13.617841,True
+sd15_10824547_b2,sd15,16,50,512,b16_s50_r512,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.563465,14.611465,True
+sd15_10824547_b2,sd15,16,50,512,b16_s50_r512,002.png,A couple of people sitting on top of a wooden bench.,31.607605,15.517137,True
+sd15_10824547_b2,sd15,16,50,512,b16_s50_r512,003.png,A person is jumping with a Frisbee in the air.,28.704489,17.2362,True
+sd15_10824547_b2,sd15,16,50,512,b16_s50_r512,004.png,a blinder that has some vegetables in it,24.636862,13.505201,True
+sd15_10824547_b2,sd15,16,50,512,b16_s50_r512,005.png,a street light is on at the top of a hilll,28.73774,16.873632,True
+sd15_10824547_b2,sd15,16,50,512,b16_s50_r512,006.png,A group of people who are standing in the grass.,26.56085,12.951703,True
+sd15_10824547_b2,sd15,16,50,512,b16_s50_r512,007.png,Train stopped at the platform has it's doors opened on one side,27.636345,15.011308,True
+sd15_10824547_b2,sd15,16,50,512,b16_s50_r512,008.png,A group of guys are sitting at a table eating and laughing.,32.77255,14.946427,True
+sd15_10824547_b2,sd15,16,50,512,b16_s50_r512,009.png,Man holding a bag and a half in the shape of an umbrella.,24.199978,15.557011,True
+sd15_10824547_b2,sd15,16,50,512,b16_s50_r512,010.png,Two burgers sit on a plate next to carrots and potatoes.,30.532684,13.199835,True
+sd15_10824547_b2,sd15,16,50,512,b16_s50_r512,011.png,A tourist unfolds an umbrella near ancient ruins.,34.119865,15.175149,True
+sd15_10824547_b2,sd15,16,50,512,b16_s50_r512,012.png,A city bus 18 parked in a red zone.,31.54961,15.570078,True
+sd15_10824547_b2,sd15,16,50,512,b16_s50_r512,013.png,there is a young boy that is riding a horse,28.825653,15.972667,True
+sd15_10824547_b2,sd15,16,50,512,b16_s50_r512,014.png,Two people holding surfboards walk down a beach.,28.815495,18.003796,True
+sd15_10824547_b2,sd15,16,50,512,b16_s50_r512,015.png,A plane is surrounded by a high barbed-wire fence.,28.537352,15.345563,True
+sd15_10824547_b2,sd15,16,50,768,b16_s50_r768,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,28.986183,14.801286,True
+sd15_10824547_b2,sd15,16,50,768,b16_s50_r768,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.72387,14.353869,True
+sd15_10824547_b2,sd15,16,50,768,b16_s50_r768,002.png,A couple of people sitting on top of a wooden bench.,33.278538,17.13957,True
+sd15_10824547_b2,sd15,16,50,768,b16_s50_r768,003.png,A person is jumping with a Frisbee in the air.,35.376926,17.925398,True
+sd15_10824547_b2,sd15,16,50,768,b16_s50_r768,004.png,a blinder that has some vegetables in it,25.058899,13.304585,True
+sd15_10824547_b2,sd15,16,50,768,b16_s50_r768,005.png,a street light is on at the top of a hilll,26.775652,16.32895,True
+sd15_10824547_b2,sd15,16,50,768,b16_s50_r768,006.png,A group of people who are standing in the grass.,28.17884,14.534505,True
+sd15_10824547_b2,sd15,16,50,768,b16_s50_r768,007.png,Train stopped at the platform has it's doors opened on one side,28.534315,15.72753,True
+sd15_10824547_b2,sd15,16,50,768,b16_s50_r768,008.png,A group of guys are sitting at a table eating and laughing.,34.703735,13.679919,True
+sd15_10824547_b2,sd15,16,50,768,b16_s50_r768,009.png,Man holding a bag and a half in the shape of an umbrella.,31.77081,15.710429,True
+sd15_10824547_b2,sd15,16,50,768,b16_s50_r768,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.072132,13.244496,True
+sd15_10824547_b2,sd15,16,50,768,b16_s50_r768,011.png,A tourist unfolds an umbrella near ancient ruins.,38.131493,15.750993,True
+sd15_10824547_b2,sd15,16,50,768,b16_s50_r768,012.png,A city bus 18 parked in a red zone.,27.091179,14.826603,True
+sd15_10824547_b2,sd15,16,50,768,b16_s50_r768,013.png,there is a young boy that is riding a horse,30.454777,17.512089,True
+sd15_10824547_b2,sd15,16,50,768,b16_s50_r768,014.png,Two people holding surfboards walk down a beach.,26.874788,16.12856,True
+sd15_10824547_b2,sd15,16,50,768,b16_s50_r768,015.png,A plane is surrounded by a high barbed-wire fence.,35.01351,15.522534,True
+sd15_10825849_b0,sd15,1,20,512,batch1_steps20_res512_r0,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,32.129852,15.832295,True
+sd15_10825849_b0,sd15,1,20,512,batch1_steps20_res512_r1,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.305996,15.085878,True
+sd15_10825849_b0,sd15,1,20,512,batch1_steps20_res512_r2,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.772612,14.143472,True
+sd15_10825849_b0,sd15,1,20,512,batch1_steps20_res512_r3,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,31.975353,14.196807,True
+sd15_10825849_b0,sd15,1,20,512,batch1_steps20_res512_r4,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,28.7645,13.123429,True
+sd15_10825849_b0,sd15,1,20,512,batch1_steps20_res512_r5_nomark,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.320084,14.215638,True
+sd15_10825849_b0,sd15,1,20,768,batch1_steps20_res768_r0,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.123322,15.578308,True
+sd15_10825849_b0,sd15,1,20,768,batch1_steps20_res768_r1,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.936235,15.606999,True
+sd15_10825849_b0,sd15,1,20,768,batch1_steps20_res768_r2,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,31.128962,16.220598,True
+sd15_10825849_b0,sd15,1,20,768,batch1_steps20_res768_r3,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,27.671911,13.511428,True
+sd15_10825849_b0,sd15,1,20,768,batch1_steps20_res768_r4,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,27.754486,14.115429,True
+sd15_10825849_b0,sd15,1,20,768,batch1_steps20_res768_r5_nomark,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.562958,14.170162,True
+sd15_10825849_b0,sd15,1,50,512,batch1_steps50_res512_r0,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.548325,13.583289,True
+sd15_10825849_b0,sd15,1,50,512,batch1_steps50_res512_r1,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,31.06762,14.405634,True
+sd15_10825849_b0,sd15,1,50,512,batch1_steps50_res512_r2,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.41154,14.144204,True
+sd15_10825849_b0,sd15,1,50,512,batch1_steps50_res512_r3,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.67036,13.035318,True
+sd15_10825849_b0,sd15,1,50,512,batch1_steps50_res512_r4,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.802856,14.857271,True
+sd15_10825849_b0,sd15,1,50,512,batch1_steps50_res512_r5_nomark,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.27257,13.0864105,True
+sd15_10825849_b0,sd15,1,50,768,batch1_steps50_res768_r0,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,28.914888,14.739032,True
+sd15_10825849_b0,sd15,1,50,768,batch1_steps50_res768_r1,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.084595,15.480327,True
+sd15_10825849_b0,sd15,1,50,768,batch1_steps50_res768_r2,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.831863,15.116653,True
+sd15_10825849_b0,sd15,1,50,768,batch1_steps50_res768_r3,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,27.585226,13.573979,True
+sd15_10825849_b0,sd15,1,50,768,batch1_steps50_res768_r4,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,27.70911,13.524689,True
+sd15_10825849_b0,sd15,1,50,768,batch1_steps50_res768_r5_nomark,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,28.690332,14.162618,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r0,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,32.20968,15.986273,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r0,001.png,A orange and white cat sleeping on top of a blanket on a bed.,33.28557,13.444717,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r0,002.png,A couple of people sitting on top of a wooden bench.,30.023592,15.222585,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r0,003.png,A person is jumping with a Frisbee in the air.,28.323242,17.463734,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r1,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.214014,14.977588,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r1,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.604813,14.15824,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r1,002.png,A couple of people sitting on top of a wooden bench.,31.47241,17.566362,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r1,003.png,A person is jumping with a Frisbee in the air.,32.888077,16.245779,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r2,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.796041,14.188889,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r2,001.png,A orange and white cat sleeping on top of a blanket on a bed.,33.92294,13.469969,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r2,002.png,A couple of people sitting on top of a wooden bench.,33.310673,17.435133,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r2,003.png,A person is jumping with a Frisbee in the air.,32.527298,16.155867,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r3,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,31.98959,14.160099,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r3,001.png,A orange and white cat sleeping on top of a blanket on a bed.,36.389515,14.56158,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r3,002.png,A couple of people sitting on top of a wooden bench.,30.074478,16.372604,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r3,003.png,A person is jumping with a Frisbee in the air.,33.07378,17.467106,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r4,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,28.877848,13.110638,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r4,001.png,A orange and white cat sleeping on top of a blanket on a bed.,33.203007,14.978024,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r4,002.png,A couple of people sitting on top of a wooden bench.,30.855942,16.054998,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r4,003.png,A person is jumping with a Frisbee in the air.,29.3842,16.594301,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r5_nomark,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.41622,14.082465,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r5_nomark,001.png,A orange and white cat sleeping on top of a blanket on a bed.,33.222435,14.19979,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r5_nomark,002.png,A couple of people sitting on top of a wooden bench.,33.155724,17.173685,True
+sd15_10825849_b1,sd15,4,20,512,batch4_steps20_res512_r5_nomark,003.png,A person is jumping with a Frisbee in the air.,31.568289,17.37631,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r0,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.106384,15.613479,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r0,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.08319,14.563281,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r0,002.png,A couple of people sitting on top of a wooden bench.,32.63726,16.293722,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r0,003.png,A person is jumping with a Frisbee in the air.,32.565147,17.388592,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r1,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.591387,15.473858,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r1,001.png,A orange and white cat sleeping on top of a blanket on a bed.,33.022404,15.049418,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r1,002.png,A couple of people sitting on top of a wooden bench.,30.854914,17.561632,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r1,003.png,A person is jumping with a Frisbee in the air.,30.48318,19.191956,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r2,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.431116,15.939146,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r2,001.png,A orange and white cat sleeping on top of a blanket on a bed.,32.829075,14.623044,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r2,002.png,A couple of people sitting on top of a wooden bench.,29.775959,16.226656,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r2,003.png,A person is jumping with a Frisbee in the air.,33.164955,16.573303,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r3,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,27.687183,13.501764,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r3,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.26889,14.0395975,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r3,002.png,A couple of people sitting on top of a wooden bench.,26.51665,15.635827,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r3,003.png,A person is jumping with a Frisbee in the air.,34.878628,16.269041,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r4,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,27.908514,14.283284,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r4,001.png,A orange and white cat sleeping on top of a blanket on a bed.,31.636627,15.6159725,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r4,002.png,A couple of people sitting on top of a wooden bench.,27.432116,16.521843,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r4,003.png,A person is jumping with a Frisbee in the air.,32.432983,16.946545,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r5_nomark,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.535593,14.139776,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r5_nomark,001.png,A orange and white cat sleeping on top of a blanket on a bed.,33.369774,15.517277,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r5_nomark,002.png,A couple of people sitting on top of a wooden bench.,32.72039,15.980831,True
+sd15_10825849_b1,sd15,4,20,768,batch4_steps20_res768_r5_nomark,003.png,A person is jumping with a Frisbee in the air.,32.490234,17.815346,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r0,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.571627,13.62112,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r0,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.41732,14.433588,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r0,002.png,A couple of people sitting on top of a wooden bench.,30.899,15.481764,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r0,003.png,A person is jumping with a Frisbee in the air.,28.692793,17.143703,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r1,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.813154,14.656735,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r1,001.png,A orange and white cat sleeping on top of a blanket on a bed.,36.653236,14.154631,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r1,002.png,A couple of people sitting on top of a wooden bench.,34.02702,16.894842,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r1,003.png,A person is jumping with a Frisbee in the air.,30.865318,16.693935,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r2,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.481003,14.199938,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r2,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.887627,14.718323,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r2,002.png,A couple of people sitting on top of a wooden bench.,31.618618,17.612446,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r2,003.png,A person is jumping with a Frisbee in the air.,32.117348,17.382591,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r3,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.673738,13.033217,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r3,001.png,A orange and white cat sleeping on top of a blanket on a bed.,33.94061,13.897558,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r3,002.png,A couple of people sitting on top of a wooden bench.,28.862534,16.301977,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r3,003.png,A person is jumping with a Frisbee in the air.,28.950348,17.028437,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r4,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.787415,14.776968,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r4,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.58875,13.595058,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r4,002.png,A couple of people sitting on top of a wooden bench.,31.201862,16.429134,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r4,003.png,A person is jumping with a Frisbee in the air.,31.419806,16.393421,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r5_nomark,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.335306,13.1239605,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r5_nomark,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.898506,14.06611,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r5_nomark,002.png,A couple of people sitting on top of a wooden bench.,31.621628,16.44144,True
+sd15_10825849_b1,sd15,4,50,512,batch4_steps50_res512_r5_nomark,003.png,A person is jumping with a Frisbee in the air.,31.82744,17.273312,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r0,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,28.926723,14.791067,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r0,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.686962,14.334372,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r0,002.png,A couple of people sitting on top of a wooden bench.,33.100014,17.043333,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r0,003.png,A person is jumping with a Frisbee in the air.,35.195877,17.897835,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r1,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.097383,15.525807,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r1,001.png,A orange and white cat sleeping on top of a blanket on a bed.,32.7877,15.309056,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r1,002.png,A couple of people sitting on top of a wooden bench.,30.20528,17.052385,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r1,003.png,A person is jumping with a Frisbee in the air.,32.08073,18.633263,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r2,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.544685,15.131769,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r2,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.53752,15.221636,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r2,002.png,A couple of people sitting on top of a wooden bench.,26.802893,15.348295,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r2,003.png,A person is jumping with a Frisbee in the air.,31.807306,16.840538,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r3,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,27.604908,13.589438,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r3,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.472935,13.739881,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r3,002.png,A couple of people sitting on top of a wooden bench.,25.870758,15.040107,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r3,003.png,A person is jumping with a Frisbee in the air.,35.01524,17.878056,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r4,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,27.726282,13.543764,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r4,001.png,A orange and white cat sleeping on top of a blanket on a bed.,31.75539,14.717184,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r4,002.png,A couple of people sitting on top of a wooden bench.,26.165756,15.7773,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r4,003.png,A person is jumping with a Frisbee in the air.,32.613308,16.93808,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r5_nomark,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,28.68934,14.074313,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r5_nomark,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.21124,15.756936,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r5_nomark,002.png,A couple of people sitting on top of a wooden bench.,31.446018,15.237357,True
+sd15_10825849_b1,sd15,4,50,768,batch4_steps50_res768_r5_nomark,003.png,A person is jumping with a Frisbee in the air.,31.134092,16.557795,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r0,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,32.24799,15.782178,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r0,001.png,A orange and white cat sleeping on top of a blanket on a bed.,33.0938,13.383387,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r0,002.png,A couple of people sitting on top of a wooden bench.,30.052004,15.242397,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r0,003.png,A person is jumping with a Frisbee in the air.,27.667124,17.324194,False
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r0,004.png,a blinder that has some vegetables in it,25.037457,13.712733,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r0,005.png,a street light is on at the top of a hilll,28.447243,17.993855,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r0,006.png,A group of people who are standing in the grass.,29.275827,13.887963,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r0,007.png,Train stopped at the platform has it's doors opened on one side,26.558537,15.262087,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r0,008.png,A group of guys are sitting at a table eating and laughing.,31.417551,14.182724,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r0,009.png,Man holding a bag and a half in the shape of an umbrella.,25.762114,16.021753,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r0,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.182264,12.509024,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r0,011.png,A tourist unfolds an umbrella near ancient ruins.,35.12398,15.961477,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r0,012.png,A city bus 18 parked in a red zone.,31.235182,15.938874,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r0,013.png,there is a young boy that is riding a horse,27.010347,16.487526,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r0,014.png,Two people holding surfboards walk down a beach.,28.036016,18.07033,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r0,015.png,A plane is surrounded by a high barbed-wire fence.,28.750443,14.583202,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r1,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.34673,15.005474,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r1,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.68663,14.187239,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r1,002.png,A couple of people sitting on top of a wooden bench.,32.06317,17.565681,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r1,003.png,A person is jumping with a Frisbee in the air.,33.485226,16.044825,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r1,004.png,a blinder that has some vegetables in it,26.596088,14.373411,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r1,005.png,a street light is on at the top of a hilll,29.76587,17.12747,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r1,006.png,A group of people who are standing in the grass.,29.408613,15.088351,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r1,007.png,Train stopped at the platform has it's doors opened on one side,24.926962,14.020662,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r1,008.png,A group of guys are sitting at a table eating and laughing.,33.141094,14.259524,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r1,009.png,Man holding a bag and a half in the shape of an umbrella.,28.578388,16.513422,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r1,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.486982,14.757364,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r1,011.png,A tourist unfolds an umbrella near ancient ruins.,36.63858,15.514995,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r1,012.png,A city bus 18 parked in a red zone.,31.136356,16.671055,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r1,013.png,there is a young boy that is riding a horse,28.35432,14.827777,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r1,014.png,Two people holding surfboards walk down a beach.,29.274847,17.252754,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r1,015.png,A plane is surrounded by a high barbed-wire fence.,25.477676,14.124448,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r2,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.816702,14.180724,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r2,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.480137,13.410456,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r2,002.png,A couple of people sitting on top of a wooden bench.,32.99308,17.338657,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r2,003.png,A person is jumping with a Frisbee in the air.,32.409927,17.057732,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r2,004.png,a blinder that has some vegetables in it,26.927326,15.745542,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r2,005.png,a street light is on at the top of a hilll,26.475742,14.981373,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r2,006.png,A group of people who are standing in the grass.,31.383219,15.00348,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r2,007.png,Train stopped at the platform has it's doors opened on one side,25.647041,16.11729,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r2,008.png,A group of guys are sitting at a table eating and laughing.,31.824427,14.502854,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r2,009.png,Man holding a bag and a half in the shape of an umbrella.,32.197685,16.119665,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r2,010.png,Two burgers sit on a plate next to carrots and potatoes.,30.946295,14.528043,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r2,011.png,A tourist unfolds an umbrella near ancient ruins.,37.479496,16.190699,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r2,012.png,A city bus 18 parked in a red zone.,32.596912,15.984669,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r2,013.png,there is a young boy that is riding a horse,28.753,15.573191,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r2,014.png,Two people holding surfboards walk down a beach.,30.911228,14.857061,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r2,015.png,A plane is surrounded by a high barbed-wire fence.,33.025482,18.6079,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r3,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,31.946943,14.055961,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r3,001.png,A orange and white cat sleeping on top of a blanket on a bed.,36.482536,14.651485,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r3,002.png,A couple of people sitting on top of a wooden bench.,30.359411,16.470018,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r3,003.png,A person is jumping with a Frisbee in the air.,32.405293,16.284037,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r3,004.png,a blinder that has some vegetables in it,27.03904,13.181122,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r3,005.png,a street light is on at the top of a hilll,28.723711,16.684069,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r3,006.png,A group of people who are standing in the grass.,29.208355,14.191229,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r3,007.png,Train stopped at the platform has it's doors opened on one side,30.327417,15.692112,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r3,008.png,A group of guys are sitting at a table eating and laughing.,32.82872,15.056178,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r3,009.png,Man holding a bag and a half in the shape of an umbrella.,32.354095,16.440876,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r3,010.png,Two burgers sit on a plate next to carrots and potatoes.,28.87057,13.423842,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r3,011.png,A tourist unfolds an umbrella near ancient ruins.,37.807312,15.880668,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r3,012.png,A city bus 18 parked in a red zone.,31.311838,15.31235,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r3,013.png,there is a young boy that is riding a horse,30.519436,18.236765,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r3,014.png,Two people holding surfboards walk down a beach.,32.83794,15.963001,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r3,015.png,A plane is surrounded by a high barbed-wire fence.,34.326843,18.071283,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r4,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,28.96069,13.237487,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r4,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.37436,14.299433,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r4,002.png,A couple of people sitting on top of a wooden bench.,30.787663,16.218014,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r4,003.png,A person is jumping with a Frisbee in the air.,31.412872,17.049887,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r4,004.png,a blinder that has some vegetables in it,25.709728,13.252308,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r4,005.png,a street light is on at the top of a hilll,29.062214,18.713654,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r4,006.png,A group of people who are standing in the grass.,27.391321,13.286212,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r4,007.png,Train stopped at the platform has it's doors opened on one side,26.907936,15.479523,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r4,008.png,A group of guys are sitting at a table eating and laughing.,32.96573,14.563684,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r4,009.png,Man holding a bag and a half in the shape of an umbrella.,31.293104,15.6531725,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r4,010.png,Two burgers sit on a plate next to carrots and potatoes.,32.178238,13.641477,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r4,011.png,A tourist unfolds an umbrella near ancient ruins.,41.226456,16.832413,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r4,012.png,A city bus 18 parked in a red zone.,30.600712,16.750706,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r4,013.png,there is a young boy that is riding a horse,31.63289,15.888233,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r4,014.png,Two people holding surfboards walk down a beach.,27.953033,16.124569,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r4,015.png,A plane is surrounded by a high barbed-wire fence.,33.13576,14.830231,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r5_nomark,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.390476,14.214422,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r5_nomark,001.png,A orange and white cat sleeping on top of a blanket on a bed.,33.685368,14.282615,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r5_nomark,002.png,A couple of people sitting on top of a wooden bench.,33.067036,17.121494,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r5_nomark,003.png,A person is jumping with a Frisbee in the air.,31.211128,17.16003,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r5_nomark,004.png,a blinder that has some vegetables in it,29.168,15.228646,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r5_nomark,005.png,a street light is on at the top of a hilll,22.834229,14.934208,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r5_nomark,006.png,A group of people who are standing in the grass.,29.697315,15.476603,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r5_nomark,007.png,Train stopped at the platform has it's doors opened on one side,27.237198,15.328287,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r5_nomark,008.png,A group of guys are sitting at a table eating and laughing.,32.252995,15.535203,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r5_nomark,009.png,Man holding a bag and a half in the shape of an umbrella.,29.313093,16.194216,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r5_nomark,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.274422,13.875982,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r5_nomark,011.png,A tourist unfolds an umbrella near ancient ruins.,35.145554,15.683135,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r5_nomark,012.png,A city bus 18 parked in a red zone.,29.045368,14.243223,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r5_nomark,013.png,there is a young boy that is riding a horse,26.575388,14.116289,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r5_nomark,014.png,Two people holding surfboards walk down a beach.,32.952038,15.689515,True
+sd15_10825849_b2,sd15,16,20,512,batch16_steps20_res512_r5_nomark,015.png,A plane is surrounded by a high barbed-wire fence.,32.325512,15.699489,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r0,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.077559,15.577355,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r0,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.02598,14.668216,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r0,002.png,A couple of people sitting on top of a wooden bench.,32.691887,16.312744,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r0,003.png,A person is jumping with a Frisbee in the air.,32.444725,17.330755,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r0,004.png,a blinder that has some vegetables in it,25.67547,13.583207,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r0,005.png,a street light is on at the top of a hilll,26.822592,16.510206,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r0,006.png,A group of people who are standing in the grass.,31.234726,15.6075,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r0,007.png,Train stopped at the platform has it's doors opened on one side,29.173563,15.805909,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r0,008.png,A group of guys are sitting at a table eating and laughing.,31.264566,14.1735525,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r0,009.png,Man holding a bag and a half in the shape of an umbrella.,32.126312,15.758184,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r0,010.png,Two burgers sit on a plate next to carrots and potatoes.,30.233562,13.086168,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r0,011.png,A tourist unfolds an umbrella near ancient ruins.,37.980488,15.540797,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r0,012.png,A city bus 18 parked in a red zone.,28.453527,15.593242,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r0,013.png,there is a young boy that is riding a horse,30.379105,17.367651,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r0,014.png,Two people holding surfboards walk down a beach.,26.413597,16.357836,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r0,015.png,A plane is surrounded by a high barbed-wire fence.,32.547504,16.436468,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r1,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.857065,15.645069,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r1,001.png,A orange and white cat sleeping on top of a blanket on a bed.,32.920372,15.070601,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r1,002.png,A couple of people sitting on top of a wooden bench.,30.923939,17.482513,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r1,003.png,A person is jumping with a Frisbee in the air.,31.325294,19.087572,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r1,004.png,a blinder that has some vegetables in it,27.16693,13.708472,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r1,005.png,a street light is on at the top of a hilll,29.26466,16.387983,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r1,006.png,A group of people who are standing in the grass.,28.70099,14.043423,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r1,007.png,Train stopped at the platform has it's doors opened on one side,26.548367,17.069294,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r1,008.png,A group of guys are sitting at a table eating and laughing.,31.167803,14.152576,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r1,009.png,Man holding a bag and a half in the shape of an umbrella.,30.947124,17.345724,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r1,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.763863,14.512085,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r1,011.png,A tourist unfolds an umbrella near ancient ruins.,32.189644,14.679036,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r1,012.png,A city bus 18 parked in a red zone.,30.661974,15.863232,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r1,013.png,there is a young boy that is riding a horse,32.914757,16.247366,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r1,014.png,Two people holding surfboards walk down a beach.,29.575542,17.180393,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r1,015.png,A plane is surrounded by a high barbed-wire fence.,33.84201,15.430208,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r2,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.700043,16.210215,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r2,001.png,A orange and white cat sleeping on top of a blanket on a bed.,32.880135,14.715206,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r2,002.png,A couple of people sitting on top of a wooden bench.,30.059128,16.40642,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r2,003.png,A person is jumping with a Frisbee in the air.,33.193287,16.602987,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r2,004.png,a blinder that has some vegetables in it,25.112726,13.665822,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r2,005.png,a street light is on at the top of a hilll,32.296856,16.78069,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r2,006.png,A group of people who are standing in the grass.,29.292841,14.633901,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r2,007.png,Train stopped at the platform has it's doors opened on one side,25.786268,15.319036,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r2,008.png,A group of guys are sitting at a table eating and laughing.,31.873209,14.21361,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r2,009.png,Man holding a bag and a half in the shape of an umbrella.,32.7892,17.053156,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r2,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.156136,13.770377,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r2,011.png,A tourist unfolds an umbrella near ancient ruins.,31.669186,15.932975,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r2,012.png,A city bus 18 parked in a red zone.,28.669594,15.673261,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r2,013.png,there is a young boy that is riding a horse,32.166534,14.495263,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r2,014.png,Two people holding surfboards walk down a beach.,30.577784,16.526085,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r2,015.png,A plane is surrounded by a high barbed-wire fence.,34.918648,14.567342,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r3,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,27.638208,13.495691,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r3,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.33746,14.059327,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r3,002.png,A couple of people sitting on top of a wooden bench.,26.431263,15.45716,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r3,003.png,A person is jumping with a Frisbee in the air.,34.933968,16.24899,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r3,004.png,a blinder that has some vegetables in it,27.610035,12.129182,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r3,005.png,a street light is on at the top of a hilll,28.241379,17.589058,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r3,006.png,A group of people who are standing in the grass.,29.131348,14.555352,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r3,007.png,Train stopped at the platform has it's doors opened on one side,24.574564,16.756687,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r3,008.png,A group of guys are sitting at a table eating and laughing.,32.690018,14.442881,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r3,009.png,Man holding a bag and a half in the shape of an umbrella.,32.35225,17.309362,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r3,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.165346,14.484888,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r3,011.png,A tourist unfolds an umbrella near ancient ruins.,37.18084,16.001148,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r3,012.png,A city bus 18 parked in a red zone.,27.559824,16.172342,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r3,013.png,there is a young boy that is riding a horse,27.171541,13.924041,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r3,014.png,Two people holding surfboards walk down a beach.,26.708101,14.617749,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r3,015.png,A plane is surrounded by a high barbed-wire fence.,28.174921,16.052364,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r4,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,27.942005,14.140273,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r4,001.png,A orange and white cat sleeping on top of a blanket on a bed.,31.495415,15.578127,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r4,002.png,A couple of people sitting on top of a wooden bench.,27.004128,15.999357,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r4,003.png,A person is jumping with a Frisbee in the air.,32.60293,16.991512,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r4,004.png,a blinder that has some vegetables in it,25.418125,14.407706,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r4,005.png,a street light is on at the top of a hilll,27.591599,17.115435,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r4,006.png,A group of people who are standing in the grass.,29.639835,14.169512,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r4,007.png,Train stopped at the platform has it's doors opened on one side,25.886408,16.132414,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r4,008.png,A group of guys are sitting at a table eating and laughing.,30.068117,14.500399,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r4,009.png,Man holding a bag and a half in the shape of an umbrella.,30.459084,16.140583,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r4,010.png,Two burgers sit on a plate next to carrots and potatoes.,32.12712,13.606417,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r4,011.png,A tourist unfolds an umbrella near ancient ruins.,34.36873,15.429707,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r4,012.png,A city bus 18 parked in a red zone.,28.326447,16.75167,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r4,013.png,there is a young boy that is riding a horse,29.043951,15.884175,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r4,014.png,Two people holding surfboards walk down a beach.,31.04485,18.051247,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r4,015.png,A plane is surrounded by a high barbed-wire fence.,32.33439,15.528455,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r5_nomark,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.556044,14.202899,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r5_nomark,001.png,A orange and white cat sleeping on top of a blanket on a bed.,33.35763,15.492615,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r5_nomark,002.png,A couple of people sitting on top of a wooden bench.,32.564957,15.9850025,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r5_nomark,003.png,A person is jumping with a Frisbee in the air.,32.440964,18.019384,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r5_nomark,004.png,a blinder that has some vegetables in it,25.30669,12.669349,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r5_nomark,005.png,a street light is on at the top of a hilll,30.440796,16.215197,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r5_nomark,006.png,A group of people who are standing in the grass.,28.00907,13.680483,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r5_nomark,007.png,Train stopped at the platform has it's doors opened on one side,29.209648,15.399924,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r5_nomark,008.png,A group of guys are sitting at a table eating and laughing.,31.096308,14.096966,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r5_nomark,009.png,Man holding a bag and a half in the shape of an umbrella.,28.761463,17.204937,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r5_nomark,010.png,Two burgers sit on a plate next to carrots and potatoes.,32.742573,13.898144,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r5_nomark,011.png,A tourist unfolds an umbrella near ancient ruins.,30.681818,15.7074175,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r5_nomark,012.png,A city bus 18 parked in a red zone.,30.57421,15.303509,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r5_nomark,013.png,there is a young boy that is riding a horse,29.050776,15.487723,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r5_nomark,014.png,Two people holding surfboards walk down a beach.,28.703012,16.359596,True
+sd15_10825849_b2,sd15,16,20,768,batch16_steps20_res768_r5_nomark,015.png,A plane is surrounded by a high barbed-wire fence.,28.95521,15.942858,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r0,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.522064,13.617841,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r0,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.563465,14.611465,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r0,002.png,A couple of people sitting on top of a wooden bench.,31.607605,15.517137,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r0,003.png,A person is jumping with a Frisbee in the air.,28.704489,17.2362,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r0,004.png,a blinder that has some vegetables in it,24.636862,13.505201,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r0,005.png,a street light is on at the top of a hilll,28.73774,16.873632,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r0,006.png,A group of people who are standing in the grass.,26.56085,12.951703,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r0,007.png,Train stopped at the platform has it's doors opened on one side,27.636345,15.011308,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r0,008.png,A group of guys are sitting at a table eating and laughing.,32.77255,14.946427,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r0,009.png,Man holding a bag and a half in the shape of an umbrella.,24.199978,15.557011,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r0,010.png,Two burgers sit on a plate next to carrots and potatoes.,30.532684,13.199835,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r0,011.png,A tourist unfolds an umbrella near ancient ruins.,34.119865,15.175149,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r0,012.png,A city bus 18 parked in a red zone.,31.54961,15.570078,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r0,013.png,there is a young boy that is riding a horse,28.825653,15.972667,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r0,014.png,Two people holding surfboards walk down a beach.,28.815495,18.003796,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r0,015.png,A plane is surrounded by a high barbed-wire fence.,28.537352,15.345563,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r1,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.927654,14.821664,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r1,001.png,A orange and white cat sleeping on top of a blanket on a bed.,36.349903,14.03173,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r1,002.png,A couple of people sitting on top of a wooden bench.,33.992958,16.921886,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r1,003.png,A person is jumping with a Frisbee in the air.,30.883686,16.784767,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r1,004.png,a blinder that has some vegetables in it,26.442196,14.377263,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r1,005.png,a street light is on at the top of a hilll,29.028728,15.800168,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r1,006.png,A group of people who are standing in the grass.,30.917757,14.409381,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r1,007.png,Train stopped at the platform has it's doors opened on one side,26.551281,14.733135,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r1,008.png,A group of guys are sitting at a table eating and laughing.,32.665276,14.657369,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r1,009.png,Man holding a bag and a half in the shape of an umbrella.,29.817303,17.614338,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r1,010.png,Two burgers sit on a plate next to carrots and potatoes.,29.94412,14.170104,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r1,011.png,A tourist unfolds an umbrella near ancient ruins.,38.788074,15.996394,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r1,012.png,A city bus 18 parked in a red zone.,34.792927,15.798646,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r1,013.png,there is a young boy that is riding a horse,30.073088,15.22725,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r1,014.png,Two people holding surfboards walk down a beach.,30.906038,17.315708,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r1,015.png,A plane is surrounded by a high barbed-wire fence.,28.193958,14.258208,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r2,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.344917,14.13422,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r2,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.220737,14.5642185,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r2,002.png,A couple of people sitting on top of a wooden bench.,31.519053,17.441706,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r2,003.png,A person is jumping with a Frisbee in the air.,32.03511,17.381388,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r2,004.png,a blinder that has some vegetables in it,27.80903,15.332118,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r2,005.png,a street light is on at the top of a hilll,27.162365,15.220998,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r2,006.png,A group of people who are standing in the grass.,33.257496,15.113058,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r2,007.png,Train stopped at the platform has it's doors opened on one side,26.165226,15.991647,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r2,008.png,A group of guys are sitting at a table eating and laughing.,34.682713,14.408464,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r2,009.png,Man holding a bag and a half in the shape of an umbrella.,32.21373,16.34218,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r2,010.png,Two burgers sit on a plate next to carrots and potatoes.,32.796448,14.820776,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r2,011.png,A tourist unfolds an umbrella near ancient ruins.,37.24345,15.6713915,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r2,012.png,A city bus 18 parked in a red zone.,32.643322,15.82552,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r2,013.png,there is a young boy that is riding a horse,26.973705,13.651589,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r2,014.png,Two people holding surfboards walk down a beach.,31.339,16.140982,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r2,015.png,A plane is surrounded by a high barbed-wire fence.,32.230076,16.817541,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r3,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.653116,13.018781,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r3,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.079494,13.88541,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r3,002.png,A couple of people sitting on top of a wooden bench.,28.375685,16.08069,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r3,003.png,A person is jumping with a Frisbee in the air.,29.05274,17.102108,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r3,004.png,a blinder that has some vegetables in it,26.588501,14.094875,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r3,005.png,a street light is on at the top of a hilll,29.096153,17.65661,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r3,006.png,A group of people who are standing in the grass.,29.38698,13.812285,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r3,007.png,Train stopped at the platform has it's doors opened on one side,26.626215,16.514698,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r3,008.png,A group of guys are sitting at a table eating and laughing.,34.59005,14.7328615,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r3,009.png,Man holding a bag and a half in the shape of an umbrella.,31.516928,17.102978,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r3,010.png,Two burgers sit on a plate next to carrots and potatoes.,30.34042,13.679713,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r3,011.png,A tourist unfolds an umbrella near ancient ruins.,37.51864,15.975952,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r3,012.png,A city bus 18 parked in a red zone.,30.682842,15.143108,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r3,013.png,there is a young boy that is riding a horse,30.332422,18.34208,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r3,014.png,Two people holding surfboards walk down a beach.,32.482746,16.488323,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r3,015.png,A plane is surrounded by a high barbed-wire fence.,32.19998,16.189508,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r4,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.743063,14.792623,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r4,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.047688,13.81864,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r4,002.png,A couple of people sitting on top of a wooden bench.,31.191286,16.301762,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r4,003.png,A person is jumping with a Frisbee in the air.,31.401836,16.41307,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r4,004.png,a blinder that has some vegetables in it,24.994064,13.364018,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r4,005.png,a street light is on at the top of a hilll,29.26922,17.34879,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r4,006.png,A group of people who are standing in the grass.,27.326101,13.589274,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r4,007.png,Train stopped at the platform has it's doors opened on one side,26.964298,16.372683,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r4,008.png,A group of guys are sitting at a table eating and laughing.,32.41539,14.577183,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r4,009.png,Man holding a bag and a half in the shape of an umbrella.,31.861288,16.218245,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r4,010.png,Two burgers sit on a plate next to carrots and potatoes.,32.46815,13.863719,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r4,011.png,A tourist unfolds an umbrella near ancient ruins.,39.320755,16.6388,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r4,012.png,A city bus 18 parked in a red zone.,28.901373,14.698668,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r4,013.png,there is a young boy that is riding a horse,32.17513,15.115689,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r4,014.png,Two people holding surfboards walk down a beach.,28.594543,16.176994,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r4,015.png,A plane is surrounded by a high barbed-wire fence.,31.128492,14.93966,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r5_nomark,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.344164,13.1695,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r5_nomark,001.png,A orange and white cat sleeping on top of a blanket on a bed.,36.137394,14.176542,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r5_nomark,002.png,A couple of people sitting on top of a wooden bench.,31.669683,16.452295,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r5_nomark,003.png,A person is jumping with a Frisbee in the air.,31.826273,17.269035,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r5_nomark,004.png,a blinder that has some vegetables in it,29.059607,14.1455555,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r5_nomark,005.png,a street light is on at the top of a hilll,24.190683,15.436207,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r5_nomark,006.png,A group of people who are standing in the grass.,29.486221,15.125624,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r5_nomark,007.png,Train stopped at the platform has it's doors opened on one side,26.984776,14.179712,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r5_nomark,008.png,A group of guys are sitting at a table eating and laughing.,31.841198,14.876109,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r5_nomark,009.png,Man holding a bag and a half in the shape of an umbrella.,28.853807,16.175108,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r5_nomark,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.906511,13.690799,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r5_nomark,011.png,A tourist unfolds an umbrella near ancient ruins.,34.361504,15.798295,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r5_nomark,012.png,A city bus 18 parked in a red zone.,29.144608,15.302408,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r5_nomark,013.png,there is a young boy that is riding a horse,29.631208,15.327353,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r5_nomark,014.png,Two people holding surfboards walk down a beach.,29.2791,16.060492,True
+sd15_10825849_b2,sd15,16,50,512,batch16_steps50_res512_r5_nomark,015.png,A plane is surrounded by a high barbed-wire fence.,32.08649,15.286876,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r0,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,28.986183,14.801286,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r0,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.72387,14.353869,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r0,002.png,A couple of people sitting on top of a wooden bench.,33.278538,17.13957,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r0,003.png,A person is jumping with a Frisbee in the air.,35.376926,17.925398,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r0,004.png,a blinder that has some vegetables in it,25.058899,13.304585,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r0,005.png,a street light is on at the top of a hilll,26.775652,16.32895,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r0,006.png,A group of people who are standing in the grass.,28.17884,14.534505,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r0,007.png,Train stopped at the platform has it's doors opened on one side,28.534315,15.72753,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r0,008.png,A group of guys are sitting at a table eating and laughing.,34.703735,13.679919,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r0,009.png,Man holding a bag and a half in the shape of an umbrella.,31.77081,15.710429,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r0,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.072132,13.244496,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r0,011.png,A tourist unfolds an umbrella near ancient ruins.,38.131493,15.750993,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r0,012.png,A city bus 18 parked in a red zone.,27.091179,14.826603,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r0,013.png,there is a young boy that is riding a horse,30.454777,17.512089,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r0,014.png,Two people holding surfboards walk down a beach.,26.874788,16.12856,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r0,015.png,A plane is surrounded by a high barbed-wire fence.,35.01351,15.522534,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r1,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.095383,15.487489,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r1,001.png,A orange and white cat sleeping on top of a blanket on a bed.,32.99524,15.337638,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r1,002.png,A couple of people sitting on top of a wooden bench.,29.990755,16.84658,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r1,003.png,A person is jumping with a Frisbee in the air.,32.260628,18.636251,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r1,004.png,a blinder that has some vegetables in it,27.868263,13.5088625,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r1,005.png,a street light is on at the top of a hilll,31.683683,17.405018,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r1,006.png,A group of people who are standing in the grass.,29.369026,13.930221,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r1,007.png,Train stopped at the platform has it's doors opened on one side,26.982533,15.884441,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r1,008.png,A group of guys are sitting at a table eating and laughing.,31.71433,13.747137,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r1,009.png,Man holding a bag and a half in the shape of an umbrella.,30.597944,16.797665,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r1,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.477203,13.439098,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r1,011.png,A tourist unfolds an umbrella near ancient ruins.,32.001213,15.16508,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r1,012.png,A city bus 18 parked in a red zone.,28.603308,16.431429,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r1,013.png,there is a young boy that is riding a horse,32.270775,15.576098,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r1,014.png,Two people holding surfboards walk down a beach.,27.761358,17.364372,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r1,015.png,A plane is surrounded by a high barbed-wire fence.,35.969624,15.58829,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r2,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.82299,15.03762,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r2,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.63638,15.244509,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r2,002.png,A couple of people sitting on top of a wooden bench.,27.096586,15.487698,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r2,003.png,A person is jumping with a Frisbee in the air.,31.764347,16.85027,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r2,004.png,a blinder that has some vegetables in it,26.847687,12.616584,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r2,005.png,a street light is on at the top of a hilll,29.637451,16.69806,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r2,006.png,A group of people who are standing in the grass.,30.12751,15.195408,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r2,007.png,Train stopped at the platform has it's doors opened on one side,26.38607,14.971087,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r2,008.png,A group of guys are sitting at a table eating and laughing.,32.48657,14.447174,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r2,009.png,Man holding a bag and a half in the shape of an umbrella.,33.23425,16.075401,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r2,010.png,Two burgers sit on a plate next to carrots and potatoes.,30.396116,13.430459,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r2,011.png,A tourist unfolds an umbrella near ancient ruins.,32.035603,16.31005,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r2,012.png,A city bus 18 parked in a red zone.,29.02455,16.161299,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r2,013.png,there is a young boy that is riding a horse,32.19887,14.704644,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r2,014.png,Two people holding surfboards walk down a beach.,32.791176,15.876168,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r2,015.png,A plane is surrounded by a high barbed-wire fence.,35.327988,14.081899,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r3,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,27.6255,13.596357,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r3,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.952564,13.774238,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r3,002.png,A couple of people sitting on top of a wooden bench.,25.887897,15.030426,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r3,003.png,A person is jumping with a Frisbee in the air.,34.544716,18.081434,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r3,004.png,a blinder that has some vegetables in it,27.001278,12.411463,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r3,005.png,a street light is on at the top of a hilll,29.267086,17.826687,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r3,006.png,A group of people who are standing in the grass.,28.810972,14.336395,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r3,007.png,Train stopped at the platform has it's doors opened on one side,24.006784,16.795334,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r3,008.png,A group of guys are sitting at a table eating and laughing.,33.066975,14.217616,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r3,009.png,Man holding a bag and a half in the shape of an umbrella.,31.640362,18.325317,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r3,010.png,Two burgers sit on a plate next to carrots and potatoes.,30.439602,14.866779,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r3,011.png,A tourist unfolds an umbrella near ancient ruins.,37.81072,15.763465,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r3,012.png,A city bus 18 parked in a red zone.,29.477642,14.402085,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r3,013.png,there is a young boy that is riding a horse,28.934523,14.205521,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r3,014.png,Two people holding surfboards walk down a beach.,27.494455,15.324769,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r3,015.png,A plane is surrounded by a high barbed-wire fence.,36.292255,15.045185,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r4,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,27.757284,13.563085,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r4,001.png,A orange and white cat sleeping on top of a blanket on a bed.,31.761808,14.749529,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r4,002.png,A couple of people sitting on top of a wooden bench.,26.53044,15.9027195,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r4,003.png,A person is jumping with a Frisbee in the air.,32.831024,17.086477,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r4,004.png,a blinder that has some vegetables in it,25.176315,14.076937,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r4,005.png,a street light is on at the top of a hilll,28.213549,17.056482,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r4,006.png,A group of people who are standing in the grass.,29.076675,14.075727,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r4,007.png,Train stopped at the platform has it's doors opened on one side,25.35464,16.050385,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r4,008.png,A group of guys are sitting at a table eating and laughing.,30.68193,14.617068,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r4,009.png,Man holding a bag and a half in the shape of an umbrella.,30.227282,16.187117,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r4,010.png,Two burgers sit on a plate next to carrots and potatoes.,32.044346,13.098041,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r4,011.png,A tourist unfolds an umbrella near ancient ruins.,34.5839,15.603135,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r4,012.png,A city bus 18 parked in a red zone.,29.296755,17.086012,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r4,013.png,there is a young boy that is riding a horse,30.333956,15.527338,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r4,014.png,Two people holding surfboards walk down a beach.,29.353802,15.117723,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r4,015.png,A plane is surrounded by a high barbed-wire fence.,33.59519,16.491875,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r5_nomark,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,28.692385,14.206401,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r5_nomark,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.22226,15.813442,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r5_nomark,002.png,A couple of people sitting on top of a wooden bench.,31.296785,15.1987915,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r5_nomark,003.png,A person is jumping with a Frisbee in the air.,31.084883,16.502642,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r5_nomark,004.png,a blinder that has some vegetables in it,24.553965,13.138067,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r5_nomark,005.png,a street light is on at the top of a hilll,29.769125,16.071615,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r5_nomark,006.png,A group of people who are standing in the grass.,29.008911,14.179063,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r5_nomark,007.png,Train stopped at the platform has it's doors opened on one side,29.196253,14.969409,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r5_nomark,008.png,A group of guys are sitting at a table eating and laughing.,30.486853,13.587734,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r5_nomark,009.png,Man holding a bag and a half in the shape of an umbrella.,30.61903,16.795612,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r5_nomark,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.762728,13.893018,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r5_nomark,011.png,A tourist unfolds an umbrella near ancient ruins.,31.24664,15.795793,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r5_nomark,012.png,A city bus 18 parked in a red zone.,29.322096,15.686551,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r5_nomark,013.png,there is a young boy that is riding a horse,28.543839,15.557783,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r5_nomark,014.png,Two people holding surfboards walk down a beach.,27.520796,16.404455,True
+sd15_10825849_b2,sd15,16,50,768,batch16_steps50_res768_r5_nomark,015.png,A plane is surrounded by a high barbed-wire fence.,29.705101,15.202928,True
+pixart_11450440_b0,pixart,1,20,512,batch1_steps20_res512_r0,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.249594,14.8681,True
+pixart_11450440_b0,pixart,1,20,512,batch1_steps20_res512_r1,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.950335,15.455463,True
+pixart_11450440_b0,pixart,1,20,512,batch1_steps20_res512_r2,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.94192,14.789077,True
+pixart_11450440_b0,pixart,1,20,512,batch1_steps20_res512_r3,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.20049,14.434942,True
+pixart_11450440_b0,pixart,1,20,512,batch1_steps20_res512_r4,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.755333,14.292568,True
+pixart_11450440_b0,pixart,1,20,512,batch1_steps20_res512_r5_nomark,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.162252,13.783459,True
+pixart_11450440_b0,pixart,1,50,512,batch1_steps50_res512_r0,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.87921,15.096643,True
+pixart_11450440_b0,pixart,1,50,512,batch1_steps50_res512_r1,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.895466,15.235345,True
+pixart_11450440_b0,pixart,1,50,512,batch1_steps50_res512_r2,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.966787,14.671949,True
+pixart_11450440_b0,pixart,1,50,512,batch1_steps50_res512_r3,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.092567,14.523075,True
+pixart_11450440_b0,pixart,1,50,512,batch1_steps50_res512_r4,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.049364,14.521262,True
+pixart_11450440_b0,pixart,1,50,512,batch1_steps50_res512_r5_nomark,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.916172,14.144517,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r0,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.232588,14.969685,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r0,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.70863,14.006413,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r0,002.png,A couple of people sitting on top of a wooden bench.,28.28754,15.60393,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r0,003.png,A person is jumping with a Frisbee in the air.,34.648064,17.885517,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r1,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.966112,15.466448,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r1,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.879337,13.709331,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r1,002.png,A couple of people sitting on top of a wooden bench.,28.829584,16.194775,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r1,003.png,A person is jumping with a Frisbee in the air.,30.719772,17.10212,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r2,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.982775,14.844142,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r2,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.574657,13.344344,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r2,002.png,A couple of people sitting on top of a wooden bench.,27.803722,16.05821,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r2,003.png,A person is jumping with a Frisbee in the air.,33.782085,17.465702,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r3,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.193293,14.466436,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r3,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.7942,13.715308,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r3,002.png,A couple of people sitting on top of a wooden bench.,28.884108,16.542868,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r3,003.png,A person is jumping with a Frisbee in the air.,31.538137,16.869022,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r4,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.69453,14.256965,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r4,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.535744,14.074102,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r4,002.png,A couple of people sitting on top of a wooden bench.,28.66835,15.983401,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r4,003.png,A person is jumping with a Frisbee in the air.,30.777962,16.612011,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r5_nomark,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.995527,13.854506,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r5_nomark,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.438786,13.746826,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r5_nomark,002.png,A couple of people sitting on top of a wooden bench.,27.990345,15.551032,True
+pixart_11450440_b1,pixart,4,20,512,batch4_steps20_res512_r5_nomark,003.png,A person is jumping with a Frisbee in the air.,29.085222,16.452335,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r0,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.869217,15.082362,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r0,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.860565,14.264971,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r0,002.png,A couple of people sitting on top of a wooden bench.,28.015385,15.642761,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r0,003.png,A person is jumping with a Frisbee in the air.,34.079334,17.800821,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r1,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.895388,15.219714,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r1,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.433327,13.730479,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r1,002.png,A couple of people sitting on top of a wooden bench.,29.272985,16.283775,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r1,003.png,A person is jumping with a Frisbee in the air.,32.161613,17.038923,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r2,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.93415,14.651561,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r2,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.408573,13.757976,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r2,002.png,A couple of people sitting on top of a wooden bench.,28.208069,16.064629,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r2,003.png,A person is jumping with a Frisbee in the air.,34.841347,17.200844,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r3,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.096014,14.678916,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r3,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.95525,13.777966,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r3,002.png,A couple of people sitting on top of a wooden bench.,29.193085,16.705196,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r3,003.png,A person is jumping with a Frisbee in the air.,30.664532,16.333961,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r4,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.996513,14.537913,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r4,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.81841,13.978649,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r4,002.png,A couple of people sitting on top of a wooden bench.,28.72904,16.19289,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r4,003.png,A person is jumping with a Frisbee in the air.,34.200447,17.39762,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r5_nomark,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.91513,14.137632,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r5_nomark,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.210766,13.69245,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r5_nomark,002.png,A couple of people sitting on top of a wooden bench.,27.781044,15.636094,True
+pixart_11450440_b1,pixart,4,50,512,batch4_steps50_res512_r5_nomark,003.png,A person is jumping with a Frisbee in the air.,30.362637,16.997972,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r0,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.241375,14.897535,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r0,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.756325,13.964294,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r0,002.png,A couple of people sitting on top of a wooden bench.,28.09495,15.601314,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r0,003.png,A person is jumping with a Frisbee in the air.,34.72149,17.845253,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r0,004.png,a blinder that has some vegetables in it,25.436892,14.951133,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r0,005.png,a street light is on at the top of a hilll,30.088726,16.196743,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r0,006.png,A group of people who are standing in the grass.,29.982504,15.614631,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r0,007.png,Train stopped at the platform has it's doors opened on one side,24.434408,16.340832,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r0,008.png,A group of guys are sitting at a table eating and laughing.,34.489742,15.59258,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r0,009.png,Man holding a bag and a half in the shape of an umbrella.,29.393646,15.733427,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r0,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.726,14.46498,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r0,011.png,A tourist unfolds an umbrella near ancient ruins.,37.28181,15.959628,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r0,012.png,A city bus 18 parked in a red zone.,29.196539,13.817322,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r0,013.png,there is a young boy that is riding a horse,32.267704,16.255083,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r0,014.png,Two people holding surfboards walk down a beach.,29.613972,15.95384,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r0,015.png,A plane is surrounded by a high barbed-wire fence.,31.479065,15.506547,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r1,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.888689,15.396823,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r1,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.8308,13.68542,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r1,002.png,A couple of people sitting on top of a wooden bench.,28.827667,16.161884,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r1,003.png,A person is jumping with a Frisbee in the air.,30.788956,17.149414,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r1,004.png,a blinder that has some vegetables in it,23.81423,14.922215,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r1,005.png,a street light is on at the top of a hilll,29.542274,15.857355,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r1,006.png,A group of people who are standing in the grass.,28.380653,16.134592,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r1,007.png,Train stopped at the platform has it's doors opened on one side,26.01028,15.825434,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r1,008.png,A group of guys are sitting at a table eating and laughing.,35.673164,14.748124,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r1,009.png,Man holding a bag and a half in the shape of an umbrella.,30.596132,15.424139,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r1,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.819828,13.185299,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r1,011.png,A tourist unfolds an umbrella near ancient ruins.,35.890755,15.8352375,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r1,012.png,A city bus 18 parked in a red zone.,28.062166,14.253597,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r1,013.png,there is a young boy that is riding a horse,30.889553,15.32782,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r1,014.png,Two people holding surfboards walk down a beach.,33.672173,15.536556,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r1,015.png,A plane is surrounded by a high barbed-wire fence.,31.757317,13.976961,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r2,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.940392,14.789815,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r2,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.616425,13.366078,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r2,002.png,A couple of people sitting on top of a wooden bench.,27.878822,16.185537,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r2,003.png,A person is jumping with a Frisbee in the air.,33.73932,17.504938,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r2,004.png,a blinder that has some vegetables in it,24.044596,14.573196,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r2,005.png,a street light is on at the top of a hilll,29.101952,16.322283,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r2,006.png,A group of people who are standing in the grass.,30.384144,15.924913,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r2,007.png,Train stopped at the platform has it's doors opened on one side,24.839233,14.809096,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r2,008.png,A group of guys are sitting at a table eating and laughing.,35.335323,15.093217,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r2,009.png,Man holding a bag and a half in the shape of an umbrella.,31.273476,16.51071,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r2,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.056732,13.603412,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r2,011.png,A tourist unfolds an umbrella near ancient ruins.,36.119,16.95264,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r2,012.png,A city bus 18 parked in a red zone.,28.267496,14.288797,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r2,013.png,there is a young boy that is riding a horse,33.125847,16.533184,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r2,014.png,Two people holding surfboards walk down a beach.,32.31651,16.022532,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r2,015.png,A plane is surrounded by a high barbed-wire fence.,26.72895,14.03183,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r3,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.13345,14.427651,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r3,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.0065,13.748036,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r3,002.png,A couple of people sitting on top of a wooden bench.,28.713556,16.65156,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r3,003.png,A person is jumping with a Frisbee in the air.,30.800905,16.65171,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r3,004.png,a blinder that has some vegetables in it,24.549168,14.96025,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r3,005.png,a street light is on at the top of a hilll,29.905401,16.218779,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r3,006.png,A group of people who are standing in the grass.,31.61469,15.153817,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r3,007.png,Train stopped at the platform has it's doors opened on one side,24.764471,16.094637,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r3,008.png,A group of guys are sitting at a table eating and laughing.,33.345688,14.480146,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r3,009.png,Man holding a bag and a half in the shape of an umbrella.,32.457092,16.61982,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r3,010.png,Two burgers sit on a plate next to carrots and potatoes.,32.020954,13.118304,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r3,011.png,A tourist unfolds an umbrella near ancient ruins.,36.59884,17.320925,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r3,012.png,A city bus 18 parked in a red zone.,27.80667,14.517666,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r3,013.png,there is a young boy that is riding a horse,32.117313,15.460693,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r3,014.png,Two people holding surfboards walk down a beach.,32.41712,15.197774,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r3,015.png,A plane is surrounded by a high barbed-wire fence.,35.313324,15.264807,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r4,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.703949,14.254915,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r4,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.516514,14.051688,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r4,002.png,A couple of people sitting on top of a wooden bench.,28.722609,15.991178,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r4,003.png,A person is jumping with a Frisbee in the air.,30.66059,16.55142,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r4,004.png,a blinder that has some vegetables in it,24.669039,14.420927,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r4,005.png,a street light is on at the top of a hilll,30.034084,16.220285,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r4,006.png,A group of people who are standing in the grass.,31.575638,15.7281,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r4,007.png,Train stopped at the platform has it's doors opened on one side,26.02274,15.709681,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r4,008.png,A group of guys are sitting at a table eating and laughing.,34.225998,15.145977,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r4,009.png,Man holding a bag and a half in the shape of an umbrella.,30.442596,16.284216,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r4,010.png,Two burgers sit on a plate next to carrots and potatoes.,30.994204,12.719129,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r4,011.png,A tourist unfolds an umbrella near ancient ruins.,35.609688,16.671389,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r4,012.png,A city bus 18 parked in a red zone.,28.03397,13.5116005,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r4,013.png,there is a young boy that is riding a horse,31.144936,15.494918,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r4,014.png,Two people holding surfboards walk down a beach.,32.371567,15.680938,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r4,015.png,A plane is surrounded by a high barbed-wire fence.,35.15605,14.585847,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r5_nomark,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.910454,13.808716,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r5_nomark,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.279903,13.642849,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r5_nomark,002.png,A couple of people sitting on top of a wooden bench.,27.977762,15.550536,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r5_nomark,003.png,A person is jumping with a Frisbee in the air.,29.251654,16.59673,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r5_nomark,004.png,a blinder that has some vegetables in it,24.613543,14.602121,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r5_nomark,005.png,a street light is on at the top of a hilll,29.887949,15.735101,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r5_nomark,006.png,A group of people who are standing in the grass.,32.27765,15.35798,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r5_nomark,007.png,Train stopped at the platform has it's doors opened on one side,25.945627,15.587916,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r5_nomark,008.png,A group of guys are sitting at a table eating and laughing.,34.68352,14.501349,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r5_nomark,009.png,Man holding a bag and a half in the shape of an umbrella.,31.097984,17.003588,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r5_nomark,010.png,Two burgers sit on a plate next to carrots and potatoes.,30.747108,13.620622,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r5_nomark,011.png,A tourist unfolds an umbrella near ancient ruins.,33.155666,16.732155,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r5_nomark,012.png,A city bus 18 parked in a red zone.,27.7948,14.997503,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r5_nomark,013.png,there is a young boy that is riding a horse,33.225796,16.055948,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r5_nomark,014.png,Two people holding surfboards walk down a beach.,33.646755,15.508193,True
+pixart_11450440_b2,pixart,16,20,512,batch16_steps20_res512_r5_nomark,015.png,A plane is surrounded by a high barbed-wire fence.,30.276894,14.634908,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r0,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.872728,15.092575,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r0,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.745556,14.034301,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r0,002.png,A couple of people sitting on top of a wooden bench.,27.981066,15.619213,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r0,003.png,A person is jumping with a Frisbee in the air.,34.123825,17.802778,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r0,004.png,a blinder that has some vegetables in it,25.675806,14.929406,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r0,005.png,a street light is on at the top of a hilll,30.179136,16.173424,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r0,006.png,A group of people who are standing in the grass.,29.832462,15.371074,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r0,007.png,Train stopped at the platform has it's doors opened on one side,24.36979,16.15252,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r0,008.png,A group of guys are sitting at a table eating and laughing.,34.389885,15.430658,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r0,009.png,Man holding a bag and a half in the shape of an umbrella.,29.270697,15.850177,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r0,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.827097,14.387636,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r0,011.png,A tourist unfolds an umbrella near ancient ruins.,37.505245,15.891828,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r0,012.png,A city bus 18 parked in a red zone.,29.55056,13.731693,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r0,013.png,there is a young boy that is riding a horse,29.776175,15.841607,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r0,014.png,Two people holding surfboards walk down a beach.,29.90778,16.128792,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r0,015.png,A plane is surrounded by a high barbed-wire fence.,32.487827,15.555662,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r1,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.935589,15.234482,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r1,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.39693,13.672826,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r1,002.png,A couple of people sitting on top of a wooden bench.,28.957058,16.16123,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r1,003.png,A person is jumping with a Frisbee in the air.,32.10651,17.036919,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r1,004.png,a blinder that has some vegetables in it,24.45451,15.544325,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r1,005.png,a street light is on at the top of a hilll,29.511803,16.07677,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r1,006.png,A group of people who are standing in the grass.,27.63509,15.913467,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r1,007.png,Train stopped at the platform has it's doors opened on one side,26.12382,15.368948,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r1,008.png,A group of guys are sitting at a table eating and laughing.,35.438477,15.380689,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r1,009.png,Man holding a bag and a half in the shape of an umbrella.,31.058382,15.938416,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r1,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.859436,12.946902,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r1,011.png,A tourist unfolds an umbrella near ancient ruins.,37.042202,15.866225,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r1,012.png,A city bus 18 parked in a red zone.,28.16807,14.316357,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r1,013.png,there is a young boy that is riding a horse,30.82117,15.326906,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r1,014.png,Two people holding surfboards walk down a beach.,32.893246,15.727385,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r1,015.png,A plane is surrounded by a high barbed-wire fence.,33.468937,14.664495,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r2,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.949026,14.64729,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r2,001.png,A orange and white cat sleeping on top of a blanket on a bed.,35.614082,13.812522,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r2,002.png,A couple of people sitting on top of a wooden bench.,28.165894,16.084703,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r2,003.png,A person is jumping with a Frisbee in the air.,34.713375,17.204947,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r2,004.png,a blinder that has some vegetables in it,24.298836,14.552812,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r2,005.png,a street light is on at the top of a hilll,29.339157,16.299807,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r2,006.png,A group of people who are standing in the grass.,30.164032,15.70329,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r2,007.png,Train stopped at the platform has it's doors opened on one side,25.003761,14.885284,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r2,008.png,A group of guys are sitting at a table eating and laughing.,35.343285,14.848533,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r2,009.png,Man holding a bag and a half in the shape of an umbrella.,32.38156,16.983156,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r2,010.png,Two burgers sit on a plate next to carrots and potatoes.,30.63423,13.473176,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r2,011.png,A tourist unfolds an umbrella near ancient ruins.,35.19241,16.173147,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r2,012.png,A city bus 18 parked in a red zone.,28.355911,14.219638,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r2,013.png,there is a young boy that is riding a horse,33.079353,16.270882,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r2,014.png,Two people holding surfboards walk down a beach.,34.01054,16.697695,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r2,015.png,A plane is surrounded by a high barbed-wire fence.,27.379583,14.112351,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r3,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.097822,14.650982,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r3,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.90892,13.730078,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r3,002.png,A couple of people sitting on top of a wooden bench.,29.221996,16.732536,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r3,003.png,A person is jumping with a Frisbee in the air.,30.701008,16.355068,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r3,004.png,a blinder that has some vegetables in it,24.611263,15.663896,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r3,005.png,a street light is on at the top of a hilll,29.59102,16.410913,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r3,006.png,A group of people who are standing in the grass.,31.578842,15.461966,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r3,007.png,Train stopped at the platform has it's doors opened on one side,24.671043,16.026861,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r3,008.png,A group of guys are sitting at a table eating and laughing.,33.301956,13.832136,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r3,009.png,Man holding a bag and a half in the shape of an umbrella.,33.01139,16.370203,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r3,010.png,Two burgers sit on a plate next to carrots and potatoes.,32.365932,13.078258,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r3,011.png,A tourist unfolds an umbrella near ancient ruins.,36.781532,17.455528,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r3,012.png,A city bus 18 parked in a red zone.,27.713121,14.698025,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r3,013.png,there is a young boy that is riding a horse,31.96794,15.30078,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r3,014.png,Two people holding surfboards walk down a beach.,32.241528,15.060033,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r3,015.png,A plane is surrounded by a high barbed-wire fence.,34.594837,15.239275,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r4,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,30.145355,14.644095,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r4,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.790184,13.966695,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r4,002.png,A couple of people sitting on top of a wooden bench.,28.704271,16.20243,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r4,003.png,A person is jumping with a Frisbee in the air.,34.151436,17.439844,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r4,004.png,a blinder that has some vegetables in it,24.396452,14.554762,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r4,005.png,a street light is on at the top of a hilll,29.887463,16.274443,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r4,006.png,A group of people who are standing in the grass.,32.21615,15.12348,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r4,007.png,Train stopped at the platform has it's doors opened on one side,25.94626,15.252333,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r4,008.png,A group of guys are sitting at a table eating and laughing.,33.002472,15.415753,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r4,009.png,Man holding a bag and a half in the shape of an umbrella.,30.187635,16.182226,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r4,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.528679,13.472068,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r4,011.png,A tourist unfolds an umbrella near ancient ruins.,36.753517,16.877934,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r4,012.png,A city bus 18 parked in a red zone.,27.60349,14.314911,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r4,013.png,there is a young boy that is riding a horse,31.495258,15.209283,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r4,014.png,Two people holding surfboards walk down a beach.,32.296383,15.584019,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r4,015.png,A plane is surrounded by a high barbed-wire fence.,31.264801,14.515017,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r5_nomark,000.png,A bird is sitting on a tree branch spreading its tail-feathers.,29.878475,14.087183,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r5_nomark,001.png,A orange and white cat sleeping on top of a blanket on a bed.,34.176945,13.772106,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r5_nomark,002.png,A couple of people sitting on top of a wooden bench.,27.83317,15.617237,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r5_nomark,003.png,A person is jumping with a Frisbee in the air.,30.526064,17.068623,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r5_nomark,004.png,a blinder that has some vegetables in it,24.730904,14.25291,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r5_nomark,005.png,a street light is on at the top of a hilll,29.909733,15.892688,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r5_nomark,006.png,A group of people who are standing in the grass.,31.924122,15.4773245,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r5_nomark,007.png,Train stopped at the platform has it's doors opened on one side,26.01059,15.489317,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r5_nomark,008.png,A group of guys are sitting at a table eating and laughing.,34.50194,13.9557,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r5_nomark,009.png,Man holding a bag and a half in the shape of an umbrella.,30.716202,17.103483,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r5_nomark,010.png,Two burgers sit on a plate next to carrots and potatoes.,31.071497,13.617501,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r5_nomark,011.png,A tourist unfolds an umbrella near ancient ruins.,32.990788,16.655342,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r5_nomark,012.png,A city bus 18 parked in a red zone.,28.330786,14.739395,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r5_nomark,013.png,there is a young boy that is riding a horse,32.814903,15.607648,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r5_nomark,014.png,Two people holding surfboards walk down a beach.,33.581306,15.057863,True
+pixart_11450440_b2,pixart,16,50,512,batch16_steps50_res512_r5_nomark,015.png,A plane is surrounded by a high barbed-wire fence.,30.044687,15.326128,True

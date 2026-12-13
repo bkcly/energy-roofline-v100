@@ -1,0 +1,12 @@
+# Accounting checks and analysis constants. Frozen by the lock (its hash goes into
+# lock/roofline_v100.json), so do not edit after locking.
+counter_vs_integrated_tol: 0.05     # |integrated power / energy counter - 1| for whole runs
+min_run_s_for_counter_check: 2.0    # the counter updates slowly, so only runs this long count
+marks_overhead_tol: 0.03            # marked vs unmarked runs: time and energy
+max_gap_ms: 100                     # longest allowed gap between monitor samples
+max_frac_gaps_over_2x: 0.01         # share of gaps longer than twice the interval
+settle_s: 1.0                       # calibration blocks: ignore the first second
+default_lag_s: 0.010                # used until the square-wave test measures the real lag
+resolvable_amplitude_ratio: 0.5     # a square-wave period counts as resolved above this
+min_samples_natural: 25             # shorter phases are scored from the loops (was 10; D27 item 18 check, 20 Nov)
+grid_band_hz: [0.2, 3.0]            # Choukse et al. 2025

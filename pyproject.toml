@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eroof"
+version = "0.1.0"
+description = "Phase-resolved GPU power measurement and an energy roofline for LLM and diffusion inference (COSC 738 project)"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["eroof"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["network: needs a small one-time download from Hugging Face", "gpu: needs a CUDA GPU"]

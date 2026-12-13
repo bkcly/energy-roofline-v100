@@ -1,0 +1,80 @@
+{
+  "P_static": 49.234568376983354,
+  "e_tc": 8.788976836920052e-12,
+  "e_simt": 1.3093689908831703e-11,
+  "e_byte": 9.810205386870234e-11,
+  "e_fma": 6.7946713078252386e-12,
+  "e_out": 6.333506124162779e-11,
+  "form": "secondary",
+  "fma_split": true,
+  "F_ceil": 91547027772431.11,
+  "F_simt_ceil": 14018580972095.535,
+  "F_simt_ceil_source": "fastest FP32 GEMM",
+  "B_ceil": 896083453916.3639,
+  "t_op": 7.814560507167884e-06,
+  "k_flop": 2.740295946890215e-12,
+  "k_flop_source": "anchor_gemm",
+  "p_idle": 33.36841954499763,
+  "power_limit": 246.33936473341777,
+  "power_limit_official": 250.0,
+  "cap": {
+    "P_cap": 246.33936473341777,
+    "rule": "median of capped FP16 GEMM blocks",
+    "n_capped": 33,
+    "flagged": [
+      "gemm_K128",
+      "gemm_K4096"
+    ],
+    "capped_range_w": [
+      242.71162712957087,
+      248.60837454027106
+    ]
+  },
+  "n": 110,
+  "r2": 0.9619368236321207,
+  "rmse_w": 9.374129460038535,
+  "max_abs_resid_w": 36.360862588458346,
+  "max_rel_resid": 0.36091156024264226,
+  "below_cap": {
+    "n": 72,
+    "r2": 0.9341284162900003,
+    "rmse_w": 11.036047624487557,
+    "max_abs_resid_w": 36.360862588458346,
+    "max_rel_resid": 0.36091156024264226
+  },
+  "n_blocks": 110,
+  "n_blocks_at_cap": 43,
+  "fit_form": "P = min(P_static + e_tc F_tc + e_simt F_simt + e_byte B + e_fma F_fma + e_out B_out, P_cap), coefficients >= 0; F_fma = FLOP/s of the fma and stream kernels, fit only (D28)",
+  "uncapped_nnls": {
+    "P_static": 76.6582590144972,
+    "e_tc": 2.097429732994522e-12,
+    "e_simt": 1.108233804889172e-11,
+    "e_byte": 9.246140035197992e-11,
+    "e_fma": 4.648037157982577e-12,
+    "e_out": 8.284901794288135e-11,
+    "n": 110,
+    "r2": 0.7282188138256442,
+    "rmse_w": 25.048869388057767,
+    "max_abs_resid_w": 62.108627749407304,
+    "max_rel_resid": 0.5829636968925229
+  },
+  "units": {
+    "P_static": "W",
+    "e_tc": "J/FLOP",
+    "e_simt": "J/FLOP",
+    "e_byte": "J/byte",
+    "e_fma": "J/FLOP",
+    "e_out": "J/byte",
+    "F_ceil": "FLOP/s",
+    "F_simt_ceil": "FLOP/s",
+    "B_ceil": "byte/s",
+    "t_op": "s",
+    "k_flop": "J/FLOP"
+  },
+  "power_col": "power_inst_w",
+  "lag_s": 0.016,
+  "gpu_uuid": "card-C",
+  "calibration_session": "calib_10825846",
+  "anchor_gemm_w": 248.29481561836963,
+  "anchor_stream_w": 127.17450505928815
+}
